@@ -1,0 +1,72 @@
+{
+ "n_primary": 3851,
+ "n_ferritin_only": 3866,
+ "added_children": 15,
+ "added_children_with_ID": 1,
+ "primary": {
+  "prevalence_pct": 5.830007,
+  "n_prevalence": 3851,
+  "cases": 235,
+  "modelC_n": 3302,
+  "modelC_cases": 202,
+  "OR_food_insecure": [
+   0.699,
+   0.5,
+   0.976
+  ],
+  "capture_n": 3302,
+  "age_minus_fi_25": [
+   16.536751,
+   8.790664,
+   24.178101
+  ],
+  "age_minus_fi_35": [
+   20.309087,
+   10.947349,
+   29.114058
+  ],
+  "fi_minus_random_25": [
+   -3.992259,
+   -8.439738,
+   0.703568
+  ],
+  "fi_minus_random_35": [
+   -3.459958,
+   -7.31444,
+   0.609759
+  ]
+ },
+ "ferritin_only": {
+  "prevalence_pct": 5.815863,
+  "n_prevalence": 3866,
+  "cases": 236,
+  "modelC_n": 3312,
+  "modelC_cases": 203,
+  "OR_food_insecure": [
+   0.694,
+   0.498,
+   0.968
+  ],
+  "capture_n": 3312,
+  "age_minus_fi_25": [
+   16.606544,
+   9.236433,
+   23.646411
+  ],
+  "age_minus_fi_35": [
+   20.3999,
+   11.720288,
+   28.596438
+  ],
+  "fi_minus_random_25": [
+   -4.044369,
+   -8.053734,
+   0.773883
+  ],
+  "fi_minus_random_35": [
+   -3.505119,
+   -6.979903,
+   0.670698
+  ]
+ }
+}

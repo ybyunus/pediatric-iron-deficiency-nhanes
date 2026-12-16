@@ -1,0 +1,21 @@
+analysis,n,cases,food_insecure,fi_any,fi_vlow,fi_adult
+"Main (Model C): WHO ferritin cutoffs, harmonized",3302,202,0.70 (0.50-0.98),,,
+Ferritin <12 ug/L at all ages,3302,185,0.73 (0.52-1.02),,,
+Ferritin <15 ug/L at all ages,3302,341,0.75 (0.54-1.03),,,
+Ferritin <=20 ug/L (AAP 2026),3302,687,0.90 (0.68-1.19),,,
+Total body iron <0 mg/kg,3244,190,0.71 (0.49-1.02),,,
+Unharmonized ferritin,3302,258,0.78 (0.57-1.08),,,
+"BRINDA CRP-adjusted ferritin, all children",2703,189,0.82 (0.56-1.20),,,
+Keep children with CRP >5 (unadjusted ferritin),3483,205,0.70 (0.50-0.97),,,
+Only children with measured CRP,2522,127,0.76 (0.50-1.15),,,
+Nonresponse-adjusted weights,3302,202,0.70 (0.51-0.96),,,
+Missing income as a category,3520,220,0.72 (0.52-1.01),,,
+FI including marginal security,3302,202,,0.80 (0.59-1.10),,
+Very low food security only,3302,202,,,0.84 (0.47-1.52),
+"Adult food security scale, 2005-2020",3302,202,,,,0.70 (0.50-1.00)
+"Adult food security scale, all six cycles",3523,210,,,,0.56 (0.36-0.85)
+Excluding supplement users or anemia treatment,2155,142,0.80 (0.53-1.21),,,
+Ages 12-35 months,1393,130,0.69 (0.47-1.00),,,
+Income below 185% of poverty,2097,134,0.84 (0.56-1.24),,,
+Outcome: anemia (WHO 2024),3302,117,1.04 (0.60-1.79),,,
+Outcome: iron deficiency anemia,3302,32,0.62 (0.23-1.68),,,

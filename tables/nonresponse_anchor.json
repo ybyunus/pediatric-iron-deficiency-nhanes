@@ -1,0 +1,51 @@
+{
+ "n_population": 5728,
+ "n_full_respondents": 3302,
+ "n_full_with_MCV_RDW": 3302,
+ "n_partial_respondents": 602,
+ "n_partial_FI": 154,
+ "n_no_blood_count": 1824,
+ "replicates": 500,
+ "seed": 2005,
+ "all partial respondents": {
+  "delta": -0.103649,
+  "ci": [
+   -0.288746,
+   0.100106
+  ],
+  "OR": 0.9,
+  "mean_p_covariates_only": 0.0791,
+  "mean_p_with_cbc": 0.0719
+ },
+ "food-insecure partial respondents": {
+  "delta": -0.19018,
+  "ci": [
+   -0.535426,
+   0.135229
+  ],
+  "OR": 0.83,
+  "mean_p_covariates_only": 0.0601,
+  "mean_p_with_cbc": 0.0502
+ },
+ "food-secure partial respondents": {
+  "delta": -0.089348,
+  "ci": [
+   -0.279249,
+   0.122502
+  ],
+  "OR": 0.91,
+  "mean_p_covariates_only": 0.0836,
+  "mean_p_with_cbc": 0.077
+ },
+ "difference FI minus FS": {
+  "delta": -0.100831,
+  "ci": [
+   -0.46055,
+   0.210724
+  ]
+ },
+ "information_check_weighted_c_statistic": {
+  "covariates_only": 0.65,
+  "covariates_plus_blood_count": 0.822
+ }
+}

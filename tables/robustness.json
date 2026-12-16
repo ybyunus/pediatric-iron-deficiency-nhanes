@@ -1,0 +1,169 @@
+{
+  "missing_blood_by": {
+    "12-23 mo": 54.7,
+    "24-35 mo": 52.2,
+    "36-71 mo": 38.1,
+    "food secure": 42.9,
+    "food insecure": 33.8
+  },
+  "missing_blood_overall_unweighted": 43.0,
+  "S1": [
+    {
+      "characteristic": "Age 12-35 months",
+      "included": 33.5,
+      "no_blood": 47.8,
+      "crp_gt5": 21.8,
+      "n_included": 3851,
+      "n_no_blood": 3076,
+      "n_crp_gt5": 223
+    },
+    {
+      "characteristic": "Male",
+      "included": 51.9,
+      "no_blood": 50.3,
+      "crp_gt5": 50.7,
+      "n_included": 3851,
+      "n_no_blood": 3076,
+      "n_crp_gt5": 223
+    },
+    {
+      "characteristic": "Hispanic",
+      "included": 25.8,
+      "no_blood": 22.5,
+      "crp_gt5": 37.3,
+      "n_included": 3851,
+      "n_no_blood": 3076,
+      "n_crp_gt5": 223
+    },
+    {
+      "characteristic": "Non-Hispanic Black",
+      "included": 14.0,
+      "no_blood": 12.7,
+      "crp_gt5": 11.5,
+      "n_included": 3851,
+      "n_no_blood": 3076,
+      "n_crp_gt5": 223
+    },
+    {
+      "characteristic": "Income below poverty",
+      "included": 27.9,
+      "no_blood": 22.8,
+      "crp_gt5": 31.4,
+      "n_included": 3851,
+      "n_no_blood": 3076,
+      "n_crp_gt5": 223
+    },
+    {
+      "characteristic": "Household food insecurity (2005-2020)",
+      "included": 22.5,
+      "no_blood": 16.7,
+      "crp_gt5": 28.4,
+      "n_included": 3851,
+      "n_no_blood": 3076,
+      "n_crp_gt5": 223
+    },
+    {
+      "characteristic": "WIC",
+      "included": 35.7,
+      "no_blood": 31.8,
+      "crp_gt5": 35.4,
+      "n_included": 3851,
+      "n_no_blood": 3076,
+      "n_crp_gt5": 223
+    },
+    {
+      "characteristic": "Insured",
+      "included": 92.7,
+      "no_blood": 93.9,
+      "crp_gt5": 89.9,
+      "n_included": 3851,
+      "n_no_blood": 3076,
+      "n_crp_gt5": 223
+    }
+  ],
+  "S2": {
+    "adj_prev_FI": "4.5 (3.4-6.5)",
+    "adj_prev_FS": "6.2 (5.5-7.9)",
+    "PR": "0.72 (0.53-0.97)",
+    "PD_pct_points": "-1.8 (-3.3--0.1)"
+  },
+  "S3": [
+    {
+      "adjustment set": "Minimal confounder set (age, sex, race/ethnicity, income, cycle)",
+      "n": 3314,
+      "OR": "0.72 (0.52-0.99)"
+    },
+    {
+      "adjustment set": "+ insurance (confounder or proxy)",
+      "n": 3312,
+      "OR": "0.71 (0.51-0.98)"
+    },
+    {
+      "adjustment set": "+ WIC and insurance (Model C; WIC as possible mediator)",
+      "n": 3302,
+      "OR": "0.70 (0.50-0.98)"
+    },
+    {
+      "adjustment set": "Age, sex, race/ethnicity, cycle only (income omitted)",
+      "n": 3532,
+      "OR": "0.78 (0.57-1.08)"
+    }
+  ],
+  "S4": {
+    "PR": 0.716,
+    "PR_upper": 0.975,
+    "E_value_point": 2.14,
+    "E_value_CI_limit": 1.19
+  },
+  "S5": [
+    {
+      "analysis": "Excluding 2005-06",
+      "n": 2704,
+      "OR": "0.62 (0.42-0.90)"
+    },
+    {
+      "analysis": "Excluding 2007-08",
+      "n": 2699,
+      "OR": "0.61 (0.42-0.90)"
+    },
+    {
+      "analysis": "Excluding 2009-10",
+      "n": 2624,
+      "OR": "0.72 (0.49-1.07)"
+    },
+    {
+      "analysis": "Excluding 2015-16",
+      "n": 2665,
+      "OR": "0.72 (0.50-1.03)"
+    },
+    {
+      "analysis": "Excluding 2017-20",
+      "n": 2516,
+      "OR": "0.88 (0.60-1.28)"
+    },
+    {
+      "analysis": "2005-2010 only",
+      "n": 1879,
+      "OR": "1.00 (0.67-1.50)"
+    },
+    {
+      "analysis": "2015-2020 only",
+      "n": 1423,
+      "OR": "0.48 (0.27-0.84)"
+    }
+  ],
+  "S6": {
+    "n": 3608,
+    "OR_MI": "0.76 (0.54-1.07)",
+    "fraction_missing_info": 0.111,
+    "df": 72.0,
+    "imputations": 20,
+    "iterations": 15,
+    "missing_pct": {
+      "pir": 8.1,
+      "food_insecure": 2.1,
+      "wic": 2.3,
+      "insured": 0.1
+    }
+  }
+}

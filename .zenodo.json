@@ -1,0 +1,38 @@
+{
+ "upload_type": "software",
+ "title": "Household food insecurity, poverty and age as indicators for iron deficiency testing under limited capacity in US children aged 1–5 years: an assay-harmonized analysis of NHANES 2005–2023 (analysis code and outputs, version 7.1)",
+ "version": "v7.1",
+ "publication_date": "2026-12-14",
+ "description": "Analysis code, one-step reproduction script (downloads public NHANES files from CDC), automated checks, independent R reconstruction, outputs, figures and documentation for the manuscript of the same title. Public NHANES data only; no restricted data are included. Unpublished manuscript; not peer reviewed.",
+ "creators": [
+  {
+   "name": "Bahadir, Yunus",
+   "affiliation": "Michael E. DeBakey High School for Health Professions; HopeResearch, HopeInHands"
+  },
+  {
+   "name": "Tursunbadalov, Muhammadjon",
+   "affiliation": "SST Champions College Prep, School of Science and Technology; HopeResearch, HopeInHands"
+  },
+  {
+   "name": "Tursunbadalov, Mustafajon",
+   "affiliation": "SST Champions College Prep, School of Science and Technology; HopeResearch, HopeInHands"
+  },
+  {
+   "name": "Kendirci, Muharrem",
+   "affiliation": "Harmony School of Innovation – Katy; HopeResearch, HopeInHands"
+  }
+ ],
+ "keywords": [
+  "iron deficiency",
+  "food insecurity",
+  "young children",
+  "screening",
+  "ferritin",
+  "assay harmonization",
+  "NHANES",
+  "missing data"
+ ],
+ "access_right": "open",
+ "language": "eng",
+ "notes": "Yunus Bahadir is the sole first author and corresponding author; Muhammadjon Tursunbadalov, Mustafajon Tursunbadalov and Muharrem Kendirci contributed equally as second authors."
+}

@@ -1,0 +1,585 @@
+{
+ "n": 3302,
+ "replicates": 500,
+ "response_model": "age group, sex, race/Hispanic origin, income group (+missing), cycle, household food security (+missing); refitted in every replicate",
+ "table": [
+  {
+   "target": "WHO ferritin cutoffs",
+   "rule": "Household food insecurity",
+   "capacity": "25%",
+   "exam": "21.0 (16.6-25.7)",
+   "ipw": "21.4 (17.6-25.8)",
+   "ipw_minus_exam": "+0.4 (-0.7 to +1.4)"
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "rule": "Household food insecurity",
+   "capacity": "35%",
+   "exam": "31.5 (27.7-35.6)",
+   "ipw": "31.9 (28.6-35.7)",
+   "ipw_minus_exam": "+0.4 (-0.6 to +1.2)"
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "rule": "Income below poverty",
+   "capacity": "25%",
+   "exam": "26.1 (21.1-32.9)",
+   "ipw": "26.1 (20.7-32.9)",
+   "ipw_minus_exam": "-0.1 (-1.1 to +1.2)"
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "rule": "Income below poverty",
+   "capacity": "35%",
+   "exam": "36.2 (30.8-43.2)",
+   "ipw": "36.0 (31.2-42.3)",
+   "ipw_minus_exam": "-0.2 (-1.5 to +1.0)"
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "rule": "Age 12-35 months",
+   "capacity": "25%",
+   "exam": "37.5 (31.4-44.1)",
+   "ipw": "35.6 (30.2-41.0)",
+   "ipw_minus_exam": "-2.0 (-3.6 to -0.9)"
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "rule": "Age 12-35 months",
+   "capacity": "35%",
+   "exam": "51.8 (43.5-60.1)",
+   "ipw": "49.8 (42.2-57.5)",
+   "ipw_minus_exam": "-2.1 (-4.1 to -0.4)"
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "rule": "Age 12-35 months, then food insecurity",
+   "capacity": "25%",
+   "exam": "37.1 (31.1-43.8)",
+   "ipw": "34.9 (30.1-40.5)",
+   "ipw_minus_exam": "-2.1 (-3.9 to -0.9)"
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "rule": "Age 12-35 months, then food insecurity",
+   "capacity": "35%",
+   "exam": "51.7 (43.3-60.1)",
+   "ipw": "49.6 (42.3-57.3)",
+   "ipw_minus_exam": "-2.1 (-4.4 to +0.0)"
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "rule": "Household food insecurity",
+   "capacity": "25%",
+   "exam": "23.6 (20.7-26.7)",
+   "ipw": "23.4 (20.9-26.2)",
+   "ipw_minus_exam": "-0.2 (-0.8 to +0.5)"
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "rule": "Household food insecurity",
+   "capacity": "35%",
+   "exam": "33.8 (31.3-36.5)",
+   "ipw": "33.6 (31.5-36.0)",
+   "ipw_minus_exam": "-0.2 (-0.7 to +0.4)"
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "rule": "Income below poverty",
+   "capacity": "25%",
+   "exam": "24.2 (21.1-27.2)",
+   "ipw": "23.7 (20.7-26.7)",
+   "ipw_minus_exam": "-0.6 (-1.0 to +0.1)"
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "rule": "Income below poverty",
+   "capacity": "35%",
+   "exam": "34.2 (31.0-37.3)",
+   "ipw": "33.8 (31.0-36.6)",
+   "ipw_minus_exam": "-0.4 (-1.1 to +0.3)"
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "rule": "Age 12-35 months",
+   "capacity": "25%",
+   "exam": "36.6 (33.5-39.7)",
+   "ipw": "35.1 (32.5-37.6)",
+   "ipw_minus_exam": "-1.5 (-2.3 to -0.8)"
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "rule": "Age 12-35 months",
+   "capacity": "35%",
+   "exam": "50.5 (46.3-54.8)",
+   "ipw": "49.1 (45.4-52.6)",
+   "ipw_minus_exam": "-1.4 (-2.7 to -0.1)"
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "rule": "Age 12-35 months, then food insecurity",
+   "capacity": "25%",
+   "exam": "36.1 (32.9-39.4)",
+   "ipw": "34.5 (31.6-37.1)",
+   "ipw_minus_exam": "-1.6 (-2.5 to -0.9)"
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "rule": "Age 12-35 months, then food insecurity",
+   "capacity": "35%",
+   "exam": "50.5 (46.4-54.7)",
+   "ipw": "48.9 (45.2-52.4)",
+   "ipw_minus_exam": "-1.6 (-2.9 to -0.3)"
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "rule": "Household food insecurity",
+   "capacity": "25%",
+   "exam": "22.0 (17.4-27.7)",
+   "ipw": "22.3 (18.2-27.3)",
+   "ipw_minus_exam": "+0.3 (-0.8 to +1.4)"
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "rule": "Household food insecurity",
+   "capacity": "35%",
+   "exam": "32.4 (28.4-37.3)",
+   "ipw": "32.7 (29.1-37.0)",
+   "ipw_minus_exam": "+0.2 (-0.7 to +1.2)"
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "rule": "Income below poverty",
+   "capacity": "25%",
+   "exam": "31.2 (25.5-38.7)",
+   "ipw": "30.7 (24.6-38.6)",
+   "ipw_minus_exam": "-0.5 (-1.7 to +0.8)"
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "rule": "Income below poverty",
+   "capacity": "35%",
+   "exam": "41.5 (35.5-49.7)",
+   "ipw": "40.3 (34.7-47.9)",
+   "ipw_minus_exam": "-1.2 (-2.6 to +0.1)"
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "rule": "Age 12-35 months",
+   "capacity": "25%",
+   "exam": "45.2 (38.9-52.7)",
+   "ipw": "41.9 (36.4-47.9)",
+   "ipw_minus_exam": "-3.3 (-5.4 to -1.8)"
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "rule": "Age 12-35 months",
+   "capacity": "35%",
+   "exam": "62.3 (53.4-71.7)",
+   "ipw": "58.7 (51.0-67.1)",
+   "ipw_minus_exam": "-3.6 (-6.2 to -1.3)"
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "rule": "Age 12-35 months, then food insecurity",
+   "capacity": "25%",
+   "exam": "44.6 (38.6-52.0)",
+   "ipw": "41.2 (36.3-47.0)",
+   "ipw_minus_exam": "-3.4 (-5.6 to -1.8)"
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "rule": "Age 12-35 months, then food insecurity",
+   "capacity": "35%",
+   "exam": "62.2 (53.1-71.7)",
+   "ipw": "58.4 (50.8-66.7)",
+   "ipw_minus_exam": "-3.8 (-6.7 to -1.1)"
+  }
+ ],
+ "contrasts": [
+  {
+   "target": "WHO ferritin cutoffs",
+   "capacity": "25%",
+   "weights": "exam",
+   "contrast": "Household food insecurity minus random selection",
+   "difference": "-4.0 (-8.4 to +0.7)",
+   "excludes_0": false
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "capacity": "25%",
+   "weights": "ipw",
+   "contrast": "Household food insecurity minus random selection",
+   "difference": "-3.6 (-7.4 to +0.8)",
+   "excludes_0": false
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "capacity": "25%",
+   "weights": "exam",
+   "contrast": "Age 12-35 months minus Household food insecurity",
+   "difference": "+16.5 (+8.8 to +24.2)",
+   "excludes_0": true
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "capacity": "25%",
+   "weights": "ipw",
+   "contrast": "Age 12-35 months minus Household food insecurity",
+   "difference": "+14.1 (+6.7 to +20.6)",
+   "excludes_0": true
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "capacity": "25%",
+   "weights": "exam",
+   "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+   "difference": "-0.5 (-1.5 to +0.7)",
+   "excludes_0": false
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "capacity": "25%",
+   "weights": "ipw",
+   "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+   "difference": "-0.6 (-2.1 to +1.1)",
+   "excludes_0": false
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "capacity": "25%",
+   "weights": "exam",
+   "contrast": "Income below poverty minus random selection",
+   "difference": "+1.1 (-3.9 to +7.9)",
+   "excludes_0": false
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "capacity": "25%",
+   "weights": "ipw",
+   "contrast": "Income below poverty minus random selection",
+   "difference": "+1.1 (-4.3 to +7.9)",
+   "excludes_0": false
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "capacity": "35%",
+   "weights": "exam",
+   "contrast": "Household food insecurity minus random selection",
+   "difference": "-3.5 (-7.3 to +0.6)",
+   "excludes_0": false
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "capacity": "35%",
+   "weights": "ipw",
+   "contrast": "Household food insecurity minus random selection",
+   "difference": "-3.1 (-6.4 to +0.7)",
+   "excludes_0": false
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "capacity": "35%",
+   "weights": "exam",
+   "contrast": "Age 12-35 months minus Household food insecurity",
+   "difference": "+20.3 (+10.9 to +29.1)",
+   "excludes_0": true
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "capacity": "35%",
+   "weights": "ipw",
+   "contrast": "Age 12-35 months minus Household food insecurity",
+   "difference": "+17.9 (+8.7 to +25.8)",
+   "excludes_0": true
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "capacity": "35%",
+   "weights": "exam",
+   "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+   "difference": "-0.2 (-0.9 to +0.1)",
+   "excludes_0": false
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "capacity": "35%",
+   "weights": "ipw",
+   "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+   "difference": "-0.2 (-0.7 to +0.4)",
+   "excludes_0": false
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "capacity": "35%",
+   "weights": "exam",
+   "contrast": "Income below poverty minus random selection",
+   "difference": "+1.2 (-4.2 to +8.2)",
+   "excludes_0": false
+  },
+  {
+   "target": "WHO ferritin cutoffs",
+   "capacity": "35%",
+   "weights": "ipw",
+   "contrast": "Income below poverty minus random selection",
+   "difference": "+1.0 (-3.8 to +7.3)",
+   "excludes_0": false
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "capacity": "25%",
+   "weights": "exam",
+   "contrast": "Household food insecurity minus random selection",
+   "difference": "-1.4 (-4.3 to +1.7)",
+   "excludes_0": false
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "capacity": "25%",
+   "weights": "ipw",
+   "contrast": "Household food insecurity minus random selection",
+   "difference": "-1.6 (-4.1 to +1.2)",
+   "excludes_0": false
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "capacity": "25%",
+   "weights": "exam",
+   "contrast": "Age 12-35 months minus Household food insecurity",
+   "difference": "+12.9 (+8.9 to +17.5)",
+   "excludes_0": true
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "capacity": "25%",
+   "weights": "ipw",
+   "contrast": "Age 12-35 months minus Household food insecurity",
+   "difference": "+11.7 (+7.8 to +15.5)",
+   "excludes_0": true
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "capacity": "25%",
+   "weights": "exam",
+   "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+   "difference": "-0.5 (-1.1 to +0.2)",
+   "excludes_0": false
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "capacity": "25%",
+   "weights": "ipw",
+   "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+   "difference": "-0.6 (-1.6 to +0.4)",
+   "excludes_0": false
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "capacity": "25%",
+   "weights": "exam",
+   "contrast": "Income below poverty minus random selection",
+   "difference": "-0.8 (-3.9 to +2.2)",
+   "excludes_0": false
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "capacity": "25%",
+   "weights": "ipw",
+   "contrast": "Income below poverty minus random selection",
+   "difference": "-1.3 (-4.3 to +1.7)",
+   "excludes_0": false
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "capacity": "35%",
+   "weights": "exam",
+   "contrast": "Household food insecurity minus random selection",
+   "difference": "-1.2 (-3.7 to +1.5)",
+   "excludes_0": false
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "capacity": "35%",
+   "weights": "ipw",
+   "contrast": "Household food insecurity minus random selection",
+   "difference": "-1.4 (-3.5 to +1.0)",
+   "excludes_0": false
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "capacity": "35%",
+   "weights": "exam",
+   "contrast": "Age 12-35 months minus Household food insecurity",
+   "difference": "+16.7 (+11.7 to +21.8)",
+   "excludes_0": true
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "capacity": "35%",
+   "weights": "ipw",
+   "contrast": "Age 12-35 months minus Household food insecurity",
+   "difference": "+15.5 (+11.3 to +19.9)",
+   "excludes_0": true
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "capacity": "35%",
+   "weights": "exam",
+   "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+   "difference": "-0.0 (-0.3 to +0.2)",
+   "excludes_0": false
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "capacity": "35%",
+   "weights": "ipw",
+   "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+   "difference": "-0.2 (-0.5 to +0.1)",
+   "excludes_0": false
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "capacity": "35%",
+   "weights": "exam",
+   "contrast": "Income below poverty minus random selection",
+   "difference": "-0.8 (-4.0 to +2.3)",
+   "excludes_0": false
+  },
+  {
+   "target": "Ferritin <=20 ug/L (AAP)",
+   "capacity": "35%",
+   "weights": "ipw",
+   "contrast": "Income below poverty minus random selection",
+   "difference": "-1.2 (-4.0 to +1.6)",
+   "excludes_0": false
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "capacity": "25%",
+   "weights": "exam",
+   "contrast": "Household food insecurity minus random selection",
+   "difference": "-3.0 (-7.6 to +2.7)",
+   "excludes_0": false
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "capacity": "25%",
+   "weights": "ipw",
+   "contrast": "Household food insecurity minus random selection",
+   "difference": "-2.7 (-6.8 to +2.3)",
+   "excludes_0": false
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "capacity": "25%",
+   "weights": "exam",
+   "contrast": "Age 12-35 months minus Household food insecurity",
+   "difference": "+23.2 (+14.8 to +30.7)",
+   "excludes_0": true
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "capacity": "25%",
+   "weights": "ipw",
+   "contrast": "Age 12-35 months minus Household food insecurity",
+   "difference": "+19.6 (+12.4 to +25.7)",
+   "excludes_0": true
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "capacity": "25%",
+   "weights": "exam",
+   "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+   "difference": "-0.6 (-1.8 to +0.7)",
+   "excludes_0": false
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "capacity": "25%",
+   "weights": "ipw",
+   "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+   "difference": "-0.7 (-2.2 to +1.1)",
+   "excludes_0": false
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "capacity": "25%",
+   "weights": "exam",
+   "contrast": "Income below poverty minus random selection",
+   "difference": "+6.2 (+0.5 to +13.7)",
+   "excludes_0": true
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "capacity": "25%",
+   "weights": "ipw",
+   "contrast": "Income below poverty minus random selection",
+   "difference": "+5.7 (-0.4 to +13.6)",
+   "excludes_0": false
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "capacity": "35%",
+   "weights": "exam",
+   "contrast": "Household food insecurity minus random selection",
+   "difference": "-2.6 (-6.6 to +2.3)",
+   "excludes_0": false
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "capacity": "35%",
+   "weights": "ipw",
+   "contrast": "Household food insecurity minus random selection",
+   "difference": "-2.3 (-5.9 to +2.0)",
+   "excludes_0": false
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "capacity": "35%",
+   "weights": "exam",
+   "contrast": "Age 12-35 months minus Household food insecurity",
+   "difference": "+29.8 (+20.0 to +39.0)",
+   "excludes_0": true
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "capacity": "35%",
+   "weights": "ipw",
+   "contrast": "Age 12-35 months minus Household food insecurity",
+   "difference": "+26.0 (+17.2 to +34.3)",
+   "excludes_0": true
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "capacity": "35%",
+   "weights": "exam",
+   "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+   "difference": "-0.1 (-0.6 to +0.2)",
+   "excludes_0": false
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "capacity": "35%",
+   "weights": "ipw",
+   "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+   "difference": "-0.3 (-0.8 to +0.4)",
+   "excludes_0": false
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "capacity": "35%",
+   "weights": "exam",
+   "contrast": "Income below poverty minus random selection",
+   "difference": "+6.5 (+0.5 to +14.7)",
+   "excludes_0": true
+  },
+  {
+   "target": "Total body iron <0 mg/kg",
+   "capacity": "35%",
+   "weights": "ipw",
+   "contrast": "Income below poverty minus random selection",
+   "difference": "+5.3 (-0.3 to +12.9)",
+   "excludes_0": false
+  }
+ ]
+}

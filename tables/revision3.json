@@ -1,0 +1,402 @@
+{
+ "screening_main": {
+  "n": 3302,
+  "table": [
+   {
+    "rule": "Household food insecurity",
+    "flagged": "22.1 (20.2-24.3)",
+    "sens": "18.0 (13.3-23.7)",
+    "spec": "77.6 (75.4-79.6)",
+    "ppv": "4.7 (3.3-6.1)",
+    "npv": "93.9 (92.7-95.1)",
+    "cap25": "21.0 (16.6-25.7)",
+    "cap35": "31.5 (27.7-35.6)"
+   },
+   {
+    "rule": "Income below poverty",
+    "flagged": "28.5 (25.8-31.4)",
+    "sens": "29.8 (23.1-38.2)",
+    "spec": "71.6 (68.9-74.3)",
+    "ppv": "6.1 (4.8-7.4)",
+    "npv": "94.3 (93.1-95.7)",
+    "cap25": "26.1 (21.1-32.9)",
+    "cap35": "36.2 (30.8-43.2)"
+   },
+   {
+    "rule": "Age 12-35 months",
+    "flagged": "34.1 (32.0-35.9)",
+    "sens": "51.2 (42.6-59.9)",
+    "spec": "67.0 (65.0-69.1)",
+    "ppv": "8.8 (6.9-10.5)",
+    "npv": "95.7 (94.5-96.9)",
+    "cap25": "37.5 (31.4-44.1)",
+    "cap35": "51.8 (43.5-60.1)"
+   },
+   {
+    "rule": "Age 12-35 months, then food insecurity",
+    "flagged": "34.1 (32.0-35.9)",
+    "sens": "51.2 (42.6-59.9)",
+    "spec": "67.0 (65.0-69.1)",
+    "ppv": "8.8 (6.9-10.5)",
+    "npv": "95.7 (94.5-96.9)",
+    "cap25": "37.1 (31.1-43.8)",
+    "cap35": "51.7 (43.3-60.1)"
+   },
+   {
+    "rule": "Random selection (no rule)",
+    "flagged": "100.0 (100.0-100.0)",
+    "sens": "100.0 (100.0-100.0)",
+    "spec": "0.0 (0.0-0.0)",
+    "ppv": "5.8 (4.7-6.8)",
+    "npv": "-",
+    "cap25": "25.0 (25.0-25.0)",
+    "cap35": "35.0 (35.0-35.0)"
+   }
+  ],
+  "contrasts": [
+   {
+    "contrast": "Household food insecurity minus Random selection (no rule)",
+    "capacity": "25%",
+    "difference_pct_points": "-4.0 (-8.4 to +0.7)"
+   },
+   {
+    "contrast": "Household food insecurity minus Random selection (no rule)",
+    "capacity": "35%",
+    "difference_pct_points": "-3.5 (-7.3 to +0.6)"
+   },
+   {
+    "contrast": "Age 12-35 months minus Household food insecurity",
+    "capacity": "25%",
+    "difference_pct_points": "+16.5 (+8.8 to +24.2)"
+   },
+   {
+    "contrast": "Age 12-35 months minus Household food insecurity",
+    "capacity": "35%",
+    "difference_pct_points": "+20.3 (+10.9 to +29.1)"
+   },
+   {
+    "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+    "capacity": "25%",
+    "difference_pct_points": "-0.5 (-1.5 to +0.7)"
+   },
+   {
+    "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+    "capacity": "35%",
+    "difference_pct_points": "-0.2 (-0.9 to +0.1)"
+   }
+  ]
+ },
+ "screening_diet": {
+  "n": 2970,
+  "table": [
+   {
+    "rule": "Household food insecurity",
+    "flagged": "22.1 (20.0-24.5)",
+    "sens": "18.5 (12.8-24.8)",
+    "spec": "77.6 (75.3-79.8)",
+    "ppv": "4.8 (2.8-6.9)",
+    "npv": "94.0 (92.5-95.4)",
+    "cap25": "21.5 (15.5-26.9)",
+    "cap35": "31.9 (26.7-36.6)"
+   },
+   {
+    "rule": "Income below poverty",
+    "flagged": "28.8 (25.5-31.7)",
+    "sens": "32.4 (24.3-41.7)",
+    "spec": "71.4 (68.4-74.6)",
+    "ppv": "6.5 (4.5-8.4)",
+    "npv": "94.5 (93.0-96.1)",
+    "cap25": "28.1 (22.0-35.2)",
+    "cap35": "38.3 (31.9-45.5)"
+   },
+   {
+    "rule": "Age 12-35 months",
+    "flagged": "35.3 (33.2-37.3)",
+    "sens": "48.1 (39.9-58.3)",
+    "spec": "65.5 (63.3-67.8)",
+    "ppv": "7.8 (6.0-9.7)",
+    "npv": "95.4 (93.8-97.0)",
+    "cap25": "34.0 (28.3-42.1)",
+    "cap35": "47.7 (39.6-58.6)"
+   },
+   {
+    "rule": "Age 12-35 months, then food insecurity",
+    "flagged": "35.3 (33.2-37.3)",
+    "sens": "48.1 (39.9-58.3)",
+    "spec": "65.5 (63.3-67.8)",
+    "ppv": "7.8 (6.0-9.7)",
+    "npv": "95.4 (93.8-97.0)",
+    "cap25": "34.4 (28.2-42.8)",
+    "cap35": "47.7 (39.4-58.5)"
+   },
+   {
+    "rule": "Random selection (no rule)",
+    "flagged": "100.0 (100.0-100.0)",
+    "sens": "100.0 (100.0-100.0)",
+    "spec": "0.0 (0.0-0.0)",
+    "ppv": "5.8 (4.4-7.1)",
+    "npv": "-",
+    "cap25": "25.0 (25.0-25.0)",
+    "cap35": "35.0 (35.0-35.0)"
+   },
+   {
+    "rule": "Age 12-35 months, then cow's milk >=500 g/day",
+    "flagged": "35.3 (33.2-37.3)",
+    "sens": "48.1 (39.9-58.3)",
+    "spec": "65.5 (63.3-67.8)",
+    "ppv": "7.8 (6.0-9.7)",
+    "npv": "95.4 (93.8-97.0)",
+    "cap25": "38.2 (31.7-46.0)",
+    "cap35": "47.8 (39.8-58.7)"
+   }
+  ],
+  "contrasts": [
+   {
+    "contrast": "Household food insecurity minus Random selection (no rule)",
+    "capacity": "25%",
+    "difference_pct_points": "-3.5 (-9.5 to +1.9)"
+   },
+   {
+    "contrast": "Household food insecurity minus Random selection (no rule)",
+    "capacity": "35%",
+    "difference_pct_points": "-3.1 (-8.3 to +1.6)"
+   },
+   {
+    "contrast": "Age 12-35 months minus Household food insecurity",
+    "capacity": "25%",
+    "difference_pct_points": "+12.6 (+6.3 to +20.9)"
+   },
+   {
+    "contrast": "Age 12-35 months minus Household food insecurity",
+    "capacity": "35%",
+    "difference_pct_points": "+15.7 (+7.8 to +25.8)"
+   },
+   {
+    "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+    "capacity": "25%",
+    "difference_pct_points": "+0.4 (-1.3 to +2.2)"
+   },
+   {
+    "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+    "capacity": "35%",
+    "difference_pct_points": "+0.0 (-0.8 to +0.2)"
+   },
+   {
+    "contrast": "Age 12-35 months, then cow's milk >=500 g/day minus Age 12-35 months",
+    "capacity": "25%",
+    "difference_pct_points": "+4.2 (+1.7 to +6.7)"
+   },
+   {
+    "contrast": "Age 12-35 months, then cow's milk >=500 g/day minus Age 12-35 months",
+    "capacity": "35%",
+    "difference_pct_points": "+0.1 (+0.0 to +1.3)"
+   }
+  ]
+ },
+ "milk_missing": {
+  "n_missing_milk": 332,
+  "missing as low": {
+   "age_then_milk_cap25": 41.1,
+   "age_cap25": 37.5
+  },
+  "missing as high": {
+   "age_then_milk_cap25": 41.8,
+   "age_cap25": 37.5
+  }
+ },
+ "screening_by_period": {
+  "2005-2010": {
+   "Household food insecurity": {
+    "sens": 18.3,
+    "ppv": 6.4,
+    "cap25": 24.9
+   },
+   "Income below poverty": {
+    "sens": 26.2,
+    "ppv": 6.1,
+    "cap25": 23.5
+   },
+   "Age 12-35 months": {
+    "sens": 54.3,
+    "ppv": 10.8,
+    "cap25": 41.7
+   },
+   "Age 12-35 months, then food insecurity": {
+    "sens": 54.3,
+    "ppv": 10.8,
+    "cap25": 41.7
+   },
+   "Random selection (no rule)": {
+    "sens": 100.0,
+    "ppv": 6.5,
+    "cap25": 25.0
+   }
+  },
+  "2015-2020": {
+   "Household food insecurity": {
+    "sens": 17.5,
+    "ppv": 3.4,
+    "cap25": 16.7
+   },
+   "Income below poverty": {
+    "sens": 34.8,
+    "ppv": 6.1,
+    "cap25": 29.9
+   },
+   "Age 12-35 months": {
+    "sens": 46.7,
+    "ppv": 6.7,
+    "cap25": 32.7
+   },
+   "Age 12-35 months, then food insecurity": {
+    "sens": 46.7,
+    "ppv": 6.7,
+    "cap25": 31.8
+   },
+   "Random selection (no rule)": {
+    "sens": 100.0,
+    "ppv": 5.1,
+    "cap25": 25.0
+   }
+  }
+ },
+ "fs_agreement": {
+  "n": 3532,
+  "weighted_xtab_pct": {
+   "household 0, adult 0": 77.5,
+   "household 0, adult 1": 0.0,
+   "household 1, adult 0": 2.6,
+   "household 1, adult 1": 19.9
+  },
+  "kappa": 0.923,
+  "agreement_pct": 97.4
+ },
+ "cases_2021_23": {
+  "cases": 8,
+  "psus": 7,
+  "strata": 7,
+  "weight_share_of_cycle_cases": 0.278
+ },
+ "period_interaction": {
+  "interaction_OR": "1.73 (0.83-3.59)",
+  "interaction_log_OR": 0.546,
+  "p": 0.142,
+  "OR_2015_2020": "0.52 (0.29-0.93)",
+  "OR_2005_2010": "0.90 (0.60-1.35)",
+  "note": "Common covariate effects; period-stratified models (Table S5) let every covariate differ by period."
+ },
+ "explanatory_same_sample": [
+  {
+   "factor": "Breastfeeding duration",
+   "n": 3284,
+   "OR_without": "0.69 (0.50-0.97)",
+   "OR_with": "0.69 (0.50-0.97)",
+   "PD_without": -1.79,
+   "PD_with": -1.78
+  },
+  {
+   "factor": "SNAP receipt (income-screened)",
+   "n": 2137,
+   "OR_without": "0.74 (0.49-1.13)",
+   "OR_with": "0.76 (0.49-1.16)",
+   "PD_without": -1.42,
+   "PD_with": -1.33
+  },
+  {
+   "factor": "Child-level food insecurity (2005-2016)",
+   "n": 2513,
+   "OR_without": "0.87 (0.60-1.27)",
+   "OR_with": "0.85 (0.45-1.60)",
+   "child_fi_OR": "1.06 (0.45-2.46)"
+  }
+ ],
+ "ipw": {
+  "model": "survey-weighted logistic: age group, sex, race/ethnicity, income group (missing as category), cycle; 2005-2020",
+  "p_range": [
+   0.33,
+   0.78
+  ],
+  "p_median": 0.61,
+  "weight_ratio_max_to_median": 1.86,
+  "truncation": "none",
+  "kish_eff_n": 2374,
+  "n": 3813,
+  "balance": [
+   {
+    "characteristic": "Age 12-35 months",
+    "all_examined": 40.0,
+    "with_blood_exam_weight": 33.5,
+    "with_blood_ipw": 39.7
+   },
+   {
+    "characteristic": "Hispanic",
+    "all_examined": 24.6,
+    "with_blood_exam_weight": 26.7,
+    "with_blood_ipw": 24.6
+   },
+   {
+    "characteristic": "NH Black",
+    "all_examined": 13.6,
+    "with_blood_exam_weight": 13.9,
+    "with_blood_ipw": 13.7
+   },
+   {
+    "characteristic": "Income below poverty",
+    "all_examined": 26.2,
+    "with_blood_exam_weight": 28.7,
+    "with_blood_ipw": 26.1
+   },
+   {
+    "characteristic": "Food insecure",
+    "all_examined": 20.3,
+    "with_blood_exam_weight": 22.8,
+    "with_blood_ipw": 21.2
+   }
+  ],
+  "note": "food security was not in the response model; its balance is a check"
+ },
+ "effect_modification": [
+  {
+   "modifier": "Hispanic",
+   "OR_FI_without": "0.40 (0.22-0.73)",
+   "OR_FI_with": "1.25 (0.78-2.01)",
+   "p_interaction": 0.006,
+   "p_holm": 0.036
+  },
+  {
+   "modifier": "income <100% poverty",
+   "OR_FI_without": "0.45 (0.26-0.76)",
+   "OR_FI_with": "1.14 (0.71-1.84)",
+   "p_interaction": 0.01,
+   "p_holm": 0.05
+  },
+  {
+   "modifier": "period 2005-10",
+   "OR_FI_without": "0.52 (0.29-0.93)",
+   "OR_FI_with": "0.90 (0.60-1.34)",
+   "p_interaction": 0.144,
+   "p_holm": 0.576
+  },
+  {
+   "modifier": "uninsured",
+   "OR_FI_without": "0.63 (0.42-0.93)",
+   "OR_FI_with": "1.31 (0.36-4.74)",
+   "p_interaction": 0.317,
+   "p_holm": 0.951
+  },
+  {
+   "modifier": "age 12-35 mo",
+   "OR_FI_without": "0.65 (0.36-1.16)",
+   "OR_FI_with": "0.75 (0.49-1.15)",
+   "p_interaction": 0.704,
+   "p_holm": 1.0
+  },
+  {
+   "modifier": "WIC",
+   "OR_FI_without": "0.68 (0.38-1.24)",
+   "OR_FI_with": "0.71 (0.46-1.11)",
+   "p_interaction": 0.916,
+   "p_holm": 1.0
+  }
+ ]
+}

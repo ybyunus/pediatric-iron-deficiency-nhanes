@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "This is an unpublished manuscript awaiting independent academic review. If you use this code or its results, please cite it as below. Yunus Bahadir is the sole first author; Muhammadjon Tursunbadalov, Mustafajon Tursunbadalov and Muharrem Kendirci contributed equally as second authors."
+type: software
+title: "Household food insecurity, poverty and age as indicators for iron deficiency testing under limited capacity in US children aged 1–5 years: an assay-harmonized analysis of NHANES 2005–2023"
+version: "v7.1"
+date-released: 2026-12-14
+repository-code: "https://github.com/ybyunus/pediatric-iron-deficiency-nhanes"
+authors:
+  - family-names: Bahadir
+    given-names: Yunus
+    email: mryunusbahadir@gmail.com
+    affiliation: "Michael E. DeBakey High School for Health Professions, Houston, TX, USA; HopeResearch, HopeInHands, Houston, TX, USA"
+  - family-names: Tursunbadalov
+    given-names: Muhammadjon
+    affiliation: "SST Champions College Prep, School of Science and Technology, Houston, TX, USA; HopeResearch, HopeInHands, Houston, TX, USA"
+  - family-names: Tursunbadalov
+    given-names: Mustafajon
+    affiliation: "SST Champions College Prep, School of Science and Technology, Houston, TX, USA; HopeResearch, HopeInHands, Houston, TX, USA"
+  - family-names: Kendirci
+    given-names: Muharrem
+    affiliation: "Harmony School of Innovation – Katy, Katy, TX, USA; HopeResearch, HopeInHands, Houston, TX, USA"
+keywords:
+  - iron deficiency
+  - food insecurity
+  - young children
+  - screening
+  - ferritin
+  - assay harmonization
+  - NHANES
+abstract: "Survey-weighted cross-sectional analysis of NHANES children aged 1–5 years (2005–2023; food insecurity analyses 2005–2020) with NCHS ferritin assay harmonization, case-capture curves comparing household food insecurity, poverty and age as targeting rules for iron deficiency testing across testing capacities, delta-adjusted sensitivity analysis for blood-draw nonresponse with an empirical anchor, and independent validation in NHANES 1999–2004. Unpublished; not peer reviewed."
