@@ -1,0 +1,366 @@
+{
+ "margins_unrounded": {
+  "adj_prev_FI": 4.467,
+  "adj_prev_FS": 6.243,
+  "PD": -1.776
+ },
+ "counts_2005_2020": {
+  "examined": 6491,
+  "with_ferritin_and_hb": 3813,
+  "of_which_crp_gt5": 205,
+  "analytic_2005_2020": 3608,
+  "complete_covariates_model_C": 3302
+ },
+ "ipw_fs": {
+  "exam_weight_OR": "0.70 (0.50-0.98)",
+  "models": [
+   {
+    "response model": "Original (age, sex, race/ethnicity, income, cycle)",
+    "p_range": "0.33-0.78",
+    "max_to_median_weight_ratio": 1.86,
+    "kish_eff_n": 2374,
+    "n_model_C": 3302,
+    "OR_food_insecurity": "0.70 (0.51-0.96)"
+   },
+   {
+    "response model": "+ household food security (secure, insecure, missing)",
+    "p_range": "0.33-0.79",
+    "max_to_median_weight_ratio": 1.86,
+    "kish_eff_n": 2370,
+    "n_model_C": 3302,
+    "OR_food_insecurity": "0.70 (0.51-0.97)"
+   },
+   {
+    "response model": "+ four-level food security, WIC and insurance (missing as categories)",
+    "p_range": "0.14-0.81",
+    "max_to_median_weight_ratio": 4.34,
+    "kish_eff_n": 2368,
+    "n_model_C": 3302,
+    "OR_food_insecurity": "0.71 (0.51-0.97)"
+   }
+  ],
+  "balance": [
+   {
+    "response model": "Original (age, sex, race/ethnicity, income, cycle)",
+    "characteristic": "Age 12-35 months",
+    "all_examined": 40.0,
+    "with_blood_exam_weight": 33.5,
+    "with_blood_ipw": 39.7
+   },
+   {
+    "response model": "Original (age, sex, race/ethnicity, income, cycle)",
+    "characteristic": "Hispanic",
+    "all_examined": 24.6,
+    "with_blood_exam_weight": 26.7,
+    "with_blood_ipw": 24.6
+   },
+   {
+    "response model": "Original (age, sex, race/ethnicity, income, cycle)",
+    "characteristic": "NH Black",
+    "all_examined": 13.6,
+    "with_blood_exam_weight": 13.9,
+    "with_blood_ipw": 13.7
+   },
+   {
+    "response model": "Original (age, sex, race/ethnicity, income, cycle)",
+    "characteristic": "Income below poverty",
+    "all_examined": 26.2,
+    "with_blood_exam_weight": 28.7,
+    "with_blood_ipw": 26.1
+   },
+   {
+    "response model": "Original (age, sex, race/ethnicity, income, cycle)",
+    "characteristic": "Household food insecure",
+    "all_examined": 20.3,
+    "with_blood_exam_weight": 22.8,
+    "with_blood_ipw": 21.2
+   },
+   {
+    "response model": "Original (age, sex, race/ethnicity, income, cycle)",
+    "characteristic": "Very low food security",
+    "all_examined": 6.0,
+    "with_blood_exam_weight": 7.1,
+    "with_blood_ipw": 6.5
+   },
+   {
+    "response model": "Original (age, sex, race/ethnicity, income, cycle)",
+    "characteristic": "WIC",
+    "all_examined": 34.2,
+    "with_blood_exam_weight": 36.3,
+    "with_blood_ipw": 34.9
+   },
+   {
+    "response model": "Original (age, sex, race/ethnicity, income, cycle)",
+    "characteristic": "Insured",
+    "all_examined": 92.4,
+    "with_blood_exam_weight": 92.1,
+    "with_blood_ipw": 92.2
+   },
+   {
+    "response model": "+ household food security (secure, insecure, missing)",
+    "characteristic": "Age 12-35 months",
+    "all_examined": 40.0,
+    "with_blood_exam_weight": 33.5,
+    "with_blood_ipw": 39.7
+   },
+   {
+    "response model": "+ household food security (secure, insecure, missing)",
+    "characteristic": "Hispanic",
+    "all_examined": 24.6,
+    "with_blood_exam_weight": 26.7,
+    "with_blood_ipw": 24.6
+   },
+   {
+    "response model": "+ household food security (secure, insecure, missing)",
+    "characteristic": "NH Black",
+    "all_examined": 13.6,
+    "with_blood_exam_weight": 13.9,
+    "with_blood_ipw": 13.7
+   },
+   {
+    "response model": "+ household food security (secure, insecure, missing)",
+    "characteristic": "Income below poverty",
+    "all_examined": 26.2,
+    "with_blood_exam_weight": 28.7,
+    "with_blood_ipw": 26.1
+   },
+   {
+    "response model": "+ household food security (secure, insecure, missing)",
+    "characteristic": "Household food insecure",
+    "all_examined": 20.3,
+    "with_blood_exam_weight": 22.8,
+    "with_blood_ipw": 20.3
+   },
+   {
+    "response model": "+ household food security (secure, insecure, missing)",
+    "characteristic": "Very low food security",
+    "all_examined": 6.0,
+    "with_blood_exam_weight": 7.1,
+    "with_blood_ipw": 6.3
+   },
+   {
+    "response model": "+ household food security (secure, insecure, missing)",
+    "characteristic": "WIC",
+    "all_examined": 34.2,
+    "with_blood_exam_weight": 36.3,
+    "with_blood_ipw": 34.8
+   },
+   {
+    "response model": "+ household food security (secure, insecure, missing)",
+    "characteristic": "Insured",
+    "all_examined": 92.4,
+    "with_blood_exam_weight": 92.1,
+    "with_blood_ipw": 92.3
+   },
+   {
+    "response model": "+ four-level food security, WIC and insurance (missing as categories)",
+    "characteristic": "Age 12-35 months",
+    "all_examined": 40.0,
+    "with_blood_exam_weight": 33.5,
+    "with_blood_ipw": 39.7
+   },
+   {
+    "response model": "+ four-level food security, WIC and insurance (missing as categories)",
+    "characteristic": "Hispanic",
+    "all_examined": 24.6,
+    "with_blood_exam_weight": 26.7,
+    "with_blood_ipw": 24.6
+   },
+   {
+    "response model": "+ four-level food security, WIC and insurance (missing as categories)",
+    "characteristic": "NH Black",
+    "all_examined": 13.6,
+    "with_blood_exam_weight": 13.9,
+    "with_blood_ipw": 13.7
+   },
+   {
+    "response model": "+ four-level food security, WIC and insurance (missing as categories)",
+    "characteristic": "Income below poverty",
+    "all_examined": 26.2,
+    "with_blood_exam_weight": 28.7,
+    "with_blood_ipw": 26.1
+   },
+   {
+    "response model": "+ four-level food security, WIC and insurance (missing as categories)",
+    "characteristic": "Household food insecure",
+    "all_examined": 20.3,
+    "with_blood_exam_weight": 22.8,
+    "with_blood_ipw": 20.3
+   },
+   {
+    "response model": "+ four-level food security, WIC and insurance (missing as categories)",
+    "characteristic": "Very low food security",
+    "all_examined": 6.0,
+    "with_blood_exam_weight": 7.1,
+    "with_blood_ipw": 6.0
+   },
+   {
+    "response model": "+ four-level food security, WIC and insurance (missing as categories)",
+    "characteristic": "WIC",
+    "all_examined": 34.2,
+    "with_blood_exam_weight": 36.3,
+    "with_blood_ipw": 34.4
+   },
+   {
+    "response model": "+ four-level food security, WIC and insurance (missing as categories)",
+    "characteristic": "Insured",
+    "all_examined": 92.4,
+    "with_blood_exam_weight": 92.1,
+    "with_blood_ipw": 92.3
+   }
+  ],
+  "fs_missing_examined": 152
+ },
+ "exclude_ge72": {
+  "n_ge72_analytic": 39,
+  "cases_ge72": 1,
+  "n_ge72_model_C": 32,
+  "n_model_C": 3270,
+  "OR": "0.70 (0.50-0.98)",
+  "prev_all": "5.9 (4.7-7.0)",
+  "prev_36_71": "4.1 (3.0-5.3)",
+  "age_source_counts": {
+   "exam": 2963,
+   "years": 707,
+   "screening": 181
+  },
+  "age_source_2017_20": {
+   "years": 707,
+   "screening": 181
+  }
+ },
+ "screening_alt_definitions": {
+  "WHO age-specific ferritin cutoffs (main)": {
+   "n": 3302,
+   "cases": 202,
+   "prevalence": 5.8,
+   "table": [
+    {
+     "rule": "Household food insecurity",
+     "cap25": "21.0 (16.6-25.7)",
+     "cap35": "31.5 (27.7-35.6)"
+    },
+    {
+     "rule": "Income below poverty",
+     "cap25": "26.1 (21.1-32.9)",
+     "cap35": "36.2 (30.8-43.2)"
+    },
+    {
+     "rule": "Age 12-35 months",
+     "cap25": "37.5 (31.4-44.1)",
+     "cap35": "51.8 (43.5-60.1)"
+    },
+    {
+     "rule": "Age 12-35 months, then food insecurity",
+     "cap25": "37.1 (31.1-43.8)",
+     "cap35": "51.7 (43.3-60.1)"
+    }
+   ],
+   "contrasts": [
+    {
+     "contrast": "Household food insecurity minus random selection",
+     "capacity": "25%",
+     "difference": "-4.0 (-8.4 to +0.7)"
+    },
+    {
+     "contrast": "Age 12-35 months minus Household food insecurity",
+     "capacity": "25%",
+     "difference": "+16.5 (+8.8 to +24.2)"
+    },
+    {
+     "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+     "capacity": "25%",
+     "difference": "-0.5 (-1.5 to +0.7)"
+    }
+   ]
+  },
+  "Ferritin <=20 ug/L (AAP 2026)": {
+   "n": 3302,
+   "cases": 687,
+   "prevalence": 21.0,
+   "table": [
+    {
+     "rule": "Household food insecurity",
+     "cap25": "23.6 (20.7-26.7)",
+     "cap35": "33.8 (31.3-36.5)"
+    },
+    {
+     "rule": "Income below poverty",
+     "cap25": "24.2 (21.1-27.2)",
+     "cap35": "34.2 (31.0-37.3)"
+    },
+    {
+     "rule": "Age 12-35 months",
+     "cap25": "36.6 (33.5-39.7)",
+     "cap35": "50.5 (46.3-54.8)"
+    },
+    {
+     "rule": "Age 12-35 months, then food insecurity",
+     "cap25": "36.1 (32.9-39.4)",
+     "cap35": "50.5 (46.4-54.7)"
+    }
+   ],
+   "contrasts": [
+    {
+     "contrast": "Household food insecurity minus random selection",
+     "capacity": "25%",
+     "difference": "-1.4 (-4.3 to +1.7)"
+    },
+    {
+     "contrast": "Age 12-35 months minus Household food insecurity",
+     "capacity": "25%",
+     "difference": "+12.9 (+8.9 to +17.5)"
+    },
+    {
+     "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+     "capacity": "25%",
+     "difference": "-0.5 (-1.1 to +0.2)"
+    }
+   ]
+  },
+  "Total body iron <0 mg/kg": {
+   "n": 3244,
+   "cases": 190,
+   "prevalence": 5.1,
+   "table": [
+    {
+     "rule": "Household food insecurity",
+     "cap25": "22.0 (17.4-27.7)",
+     "cap35": "32.4 (28.4-37.3)"
+    },
+    {
+     "rule": "Income below poverty",
+     "cap25": "31.2 (25.5-38.7)",
+     "cap35": "41.5 (35.5-49.7)"
+    },
+    {
+     "rule": "Age 12-35 months",
+     "cap25": "45.2 (38.9-52.7)",
+     "cap35": "62.3 (53.4-71.7)"
+    },
+    {
+     "rule": "Age 12-35 months, then food insecurity",
+     "cap25": "44.6 (38.6-52.0)",
+     "cap35": "62.2 (53.1-71.7)"
+    }
+   ],
+   "contrasts": [
+    {
+     "contrast": "Household food insecurity minus random selection",
+     "capacity": "25%",
+     "difference": "-3.0 (-7.6 to +2.7)"
+    },
+    {
+     "contrast": "Age 12-35 months minus Household food insecurity",
+     "capacity": "25%",
+     "difference": "+23.2 (+14.8 to +30.7)"
+    },
+    {
+     "contrast": "Age 12-35 months, then food insecurity minus Age 12-35 months",
+     "capacity": "25%",
+     "difference": "-0.6 (-1.8 to +0.7)"
+    }
+   ]
+  }
+ }
+}

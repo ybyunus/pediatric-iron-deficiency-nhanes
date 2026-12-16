@@ -1,0 +1,33 @@
+{
+  "examined": 7150,
+  "with_blood": 4074,
+  "crp_gt5_excluded": 223,
+  "analytic": 3851,
+  "analytic_by_cycle": {
+    "2005-06": 631,
+    "2007-08": 638,
+    "2009-10": 746,
+    "2015-16": 705,
+    "2017-20": 888,
+    "2021-23": 243
+  },
+  "cases": 235,
+  "modelC_n": 3302,
+  "modelC_cases": 202,
+  "prevalence": 5.83,
+  "prev_lo": 4.686,
+  "prev_hi": 6.974,
+  "df_prev": 102,
+  "prev_by_age": {
+    "3-5y": 4.09,
+    "1y": 8.699,
+    "2y": 9.784
+  },
+  "OR_fi": 0.6985,
+  "OR_lo": 0.4999,
+  "OR_hi": 0.9761,
+  "logOR": -0.3588,
+  "se": 0.1683,
+  "df_model": 87,
+  "weighted_FI_pct_modelC": 22.127
+}

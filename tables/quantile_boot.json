@@ -1,0 +1,45 @@
+{
+ "p10": {
+  "estimate": 0.21,
+  "se": 0.897,
+  "ci_normal": [
+   -1.55,
+   1.97
+  ],
+  "ci_percentile": [
+   -1.08,
+   2.39
+  ],
+  "replicates": 1000,
+  "failed": 0
+ },
+ "p25": {
+  "estimate": 1.4,
+  "se": 0.928,
+  "ci_normal": [
+   -0.42,
+   3.22
+  ],
+  "ci_percentile": [
+   -0.2,
+   3.27
+  ],
+  "replicates": 1000,
+  "failed": 0
+ },
+ "p50": {
+  "estimate": 1.66,
+  "se": 1.048,
+  "ci_normal": [
+   -0.39,
+   3.72
+  ],
+  "ci_percentile": [
+   -0.46,
+   3.53
+  ],
+  "replicates": 1000,
+  "failed": 0
+ },
+ "method": "Rao-Wu rescaled bootstrap, 1000 replicates, n_h-1 PSUs per stratum (2-PSU strata: 1 PSU drawn, weight x2)"
+}

@@ -1,0 +1,96 @@
+{
+ "instrument_by_cycle": {
+  "2005-06": "Hitachi 912",
+  "2007-08": "Hitachi 912",
+  "2009-10": "Elecsys E170",
+  "2015-16": "E170 (adjusted to e601 by NCHS) / e601",
+  "2017-20": "Cobas e601",
+  "2021-23": "Cobas e601"
+ },
+ "equations": {
+  "hitachi_to_e170": "E170 = 10^(0.989*log10(H) + 0.049)",
+  "e170_to_e601": "e601 = 0.2243 + 1.079*E170"
+ },
+ "released_precision": {
+  "2005-06": {
+   "n": 631,
+   "share_integer": 1.0,
+   "min": 2.0
+  },
+  "2007-08": {
+   "n": 638,
+   "share_integer": 1.0,
+   "min": 2.0
+  },
+  "2009-10": {
+   "n": 746,
+   "share_integer": 1.0,
+   "min": 2.0
+  },
+  "2015-16": {
+   "n": 705,
+   "share_integer": 0.096,
+   "min": 2.49
+  },
+  "2017-20": {
+   "n": 888,
+   "share_integer": 0.125,
+   "min": 2.57
+  },
+  "2021-23": {
+   "n": 243,
+   "share_integer": 0.123,
+   "min": 3.95
+  }
+ },
+ "exact_boundary_values": {
+  "Hitachi 9": 10.835568,
+  "Hitachi 10": 12.000941,
+  "Hitachi 11": 13.165031,
+  "Hitachi 12": 14.327956,
+  "Hitachi 13": 15.489814,
+  "Hitachi 14": 16.650688,
+  "E170 9": 9.9353,
+  "E170 10": 11.0143,
+  "E170 11": 12.0933,
+  "E170 12": 13.1723,
+  "E170 13": 14.2513,
+  "E170 14": 15.3303
+ },
+ "max_abs_diff_recomputed_vs_stored": 2.842170943040401e-14,
+ "threshold_rules": {
+  "WHO": "ferritin < 12 (age < 60 months) or < 15 (age >= 60 months), strict",
+  "AAP": "ferritin <= 20, inclusive",
+  "TBI": "total body iron < 0 mg/kg, strict",
+  "anemia": "hemoglobin below the WHO 2024 cutoff, strict"
+ },
+ "rounding_sensitive": {
+  "n_children": 35,
+  "of_which_classified_ID": 0,
+  "by_reported_value": {
+   "2005-06 LBXFER=10": 9,
+   "2005-06 LBXFER=13": 1,
+   "2007-08 LBXFER=10": 12,
+   "2007-08 LBXFER=13": 2,
+   "2009-10 LBXFER=11": 9,
+   "2009-10 LBXFER=14": 2
+  },
+  "within_0.3_of_cutoff": 30
+ },
+ "simulation_summary": {
+  "deterministic_prev_pct": 6.4,
+  "params_only": {
+   "prev": "7.3 (6.4-7.6)",
+   "OR": "0.76 (0.70-0.76)"
+  },
+  "rounding_only": {
+   "prev": "7.1 (6.8-7.4)",
+   "OR": "0.73 (0.69-0.79)"
+  },
+  "params_and_rounding": {
+   "prev": "7.1 (6.6-7.6)",
+   "OR": "0.73 (0.68-0.80)"
+  }
+ },
+ "note": "Simulation intervals are 2.5th-97.5th percentiles of assay-parameter and rounding draws; they are not sampling confidence intervals."
+}

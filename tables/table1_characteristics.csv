@@ -1,0 +1,19 @@
+characteristic,all,secure,insecure
+Age 12-23 months,16.0,16.0,16.3
+Age 24-35 months,18.2,18.2,18.2
+Age 36-71 months,65.8,65.8,65.5
+Male,51.6,52.2,49.4
+Hispanic,25.6,21.0,41.6
+NH White,51.0,56.0,33.9
+NH Black,14.2,13.4,16.9
+Other,9.1,9.5,7.6
+Income below 100% of poverty,28.5,21.1,54.7
+Income 100-184% of poverty,22.0,20.5,27.4
+Income 185-349% of poverty,24.1,26.4,16.2
+Income 350% or more of poverty,25.3,32.0,1.8
+"WIC, past 12 months",36.2,29.3,60.0
+"SNAP, past 12 months (asked subsample)",59.4,50.7,78.0
+Health insurance,92.1,92.7,90.1
+Iron deficiency (WHO ferritin cutoffs),5.9,6.2,5.0
+Anemia (WHO 2024 cutoffs),3.2,3.1,3.6
+Iron deficiency anemia,1.0,1.0,1.0

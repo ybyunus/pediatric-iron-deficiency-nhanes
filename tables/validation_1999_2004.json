@@ -1,0 +1,250 @@
+{
+ "n_examined": 3492,
+ "n_ferritin_and_hb": 2312,
+ "n_crp_gt5_excluded": 102,
+ "n_analytic": 2210,
+ "n_with_food_security": 2120,
+ "n_or_model": 2008,
+ "cases_WHO": 150,
+ "cases_AAP": 417,
+ "strata": 43,
+ "psus": 87,
+ "replicates": 500,
+ "seed": 2004,
+ "fi_share_pct": 19.9,
+ "toddler_share_pct": 36.7,
+ "WHO": {
+  "prevalence_pct": [
+   6.0,
+   5.0,
+   7.0
+  ],
+  "OR_FI_adjusted": [
+   1.2,
+   0.5,
+   2.24
+  ],
+  "FI minus random at 25%": [
+   2.8,
+   -6.9,
+   12.1
+  ],
+  "age minus FI at 25%": [
+   11.7,
+   1.4,
+   23.5
+  ],
+  "poverty minus random at 25%": [
+   3.8,
+   -5.0,
+   14.5
+  ],
+  "cases found at 25%: FI / age / random": [
+   27.8,
+   39.5,
+   25
+  ],
+  "FI minus random at 35%": [
+   2.5,
+   -6.0,
+   10.5
+  ],
+  "age minus FI at 35%": [
+   17.9,
+   7.6,
+   30.6
+  ],
+  "poverty minus random at 35%": [
+   4.3,
+   -5.9,
+   16.6
+  ],
+  "cases found at 35%: FI / age / random": [
+   37.5,
+   55.3,
+   35
+  ],
+  "age minus FI simultaneous band 5-95%": {
+   "sup_t": 2.111,
+   "excludes_0_at_all_caps": false,
+   "lower_min": -3.2,
+   "upper_max": 30.5,
+   "point_estimates_range": [
+    1.5,
+    17.9
+   ]
+  },
+  "FI minus random simultaneous band 5-95%": {
+   "sup_t": 2.041,
+   "excludes_0_at_all_caps": false,
+   "lower_min": -7.2,
+   "upper_max": 13.3,
+   "point_estimates_range": [
+    0.2,
+    3.0
+   ]
+  }
+ },
+ "AAP": {
+  "prevalence_pct": [
+   17.6,
+   15.0,
+   20.0
+  ],
+  "OR_FI_adjusted": [
+   1.2,
+   0.77,
+   1.77
+  ],
+  "FI minus random at 25%": [
+   1.4,
+   -3.4,
+   6.2
+  ],
+  "age minus FI at 25%": [
+   11.1,
+   5.3,
+   16.6
+  ],
+  "poverty minus random at 25%": [
+   0.9,
+   -3.2,
+   5.9
+  ],
+  "cases found at 25%: FI / age / random": [
+   26.4,
+   37.6,
+   25
+  ],
+  "FI minus random at 35%": [
+   1.3,
+   -3.0,
+   5.4
+  ],
+  "age minus FI at 35%": [
+   16.3,
+   10.3,
+   22.2
+  ],
+  "poverty minus random at 35%": [
+   1.0,
+   -3.9,
+   6.6
+  ],
+  "cases found at 35%: FI / age / random": [
+   36.3,
+   52.6,
+   35
+  ],
+  "age minus FI simultaneous band 5-95%": {
+   "sup_t": 2.153,
+   "excludes_0_at_all_caps": true,
+   "lower_min": 0.5,
+   "upper_max": 23.3,
+   "point_estimates_range": [
+    1.4,
+    16.3
+   ]
+  },
+  "FI minus random simultaneous band 5-95%": {
+   "sup_t": 1.982,
+   "excludes_0_at_all_caps": false,
+   "lower_min": -3.6,
+   "upper_max": 6.7,
+   "point_estimates_range": [
+    0.1,
+    1.5
+   ]
+  }
+ },
+ "R6_comparators": {
+  "WHO": {
+   "age then poverty minus age at 25%": [
+    -0.4,
+    -2.8,
+    2.6
+   ],
+   "finer age minus age at 25%": [
+    2.5,
+    -1.3,
+    5.4
+   ],
+   "age then poverty minus FI at 25%": [
+    11.3,
+    1.4,
+    22.6
+   ],
+   "finer age minus FI at 25%": [
+    14.1,
+    2.3,
+    27.2
+   ],
+   "age then poverty minus age at 35%": [
+    -0.1,
+    -0.5,
+    0.6
+   ],
+   "finer age minus age at 35%": [
+    0.4,
+    -0.2,
+    1.1
+   ],
+   "age then poverty minus FI at 35%": [
+    17.8,
+    7.6,
+    30.5
+   ],
+   "finer age minus FI at 35%": [
+    18.2,
+    7.8,
+    30.9
+   ]
+  },
+  "AAP": {
+   "age then poverty minus age at 25%": [
+    0.4,
+    -1.2,
+    1.9
+   ],
+   "finer age minus age at 25%": [
+    2.1,
+    0.1,
+    4.1
+   ],
+   "age then poverty minus FI at 25%": [
+    11.5,
+    6.2,
+    16.6
+   ],
+   "finer age minus FI at 25%": [
+    13.2,
+    6.9,
+    19.6
+   ],
+   "age then poverty minus age at 35%": [
+    0.1,
+    -0.2,
+    0.3
+   ],
+   "finer age minus age at 35%": [
+    0.3,
+    0.0,
+    1.0
+   ],
+   "age then poverty minus FI at 35%": [
+    16.4,
+    10.4,
+    22.1
+   ],
+   "finer age minus FI at 35%": [
+    16.6,
+    10.4,
+    22.9
+   ]
+  }
+ },
+ "prespecified_criteria": {
+  "age advantage replicates (WHO, 25%, lower limit > 0)": true,
+  "FI finding replicates (WHO, 25%, interval includes or below 0)": true
+ }
+}

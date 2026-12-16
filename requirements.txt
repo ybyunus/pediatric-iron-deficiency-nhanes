@@ -1,0 +1,11 @@
+# Python 3.13
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+patsy==1.0.3
+matplotlib==3.11.2
+# geopandas, shapely and pyogrio are needed only for the archived Harris County analysis
+# R 4.3.3 packages: survey 4.2.1, mice 3.16.0, haven 2.5.4, jsonlite 1.8.8
+# Node.js docx (manuscript build only), LibreOffice (PDF conversion only)

@@ -1,0 +1,559 @@
+{
+ "n": 3851,
+ "anemia": "WHO 2024 hemoglobin cutoffs (10.5/11.0/11.5 g/dL by age)",
+ "format": "[estimate %, lower 95%, upper 95%, n in denominator]",
+ "rows": [
+  {
+   "definition": "WHO ferritin cutoffs",
+   "age": "All 12-71 months",
+   "IDNA prevalence (denominator: all children)": [
+    4.8,
+    3.9,
+    5.9,
+    3851
+   ],
+   "ID prevalence": [
+    5.8,
+    4.8,
+    7.1,
+    3851
+   ],
+   "ID without anemia, % of ID (1 - sensitivity)": [
+    82.3,
+    74.4,
+    88.1,
+    235
+   ],
+   "Sensitivity of anemia for ID (denominator: ID)": [
+    17.7,
+    11.9,
+    25.6,
+    235
+   ],
+   "Specificity (denominator: no ID)": [
+    97.4,
+    96.7,
+    98.0,
+    3616
+   ],
+   "PPV (denominator: anemic)": [
+    30.0,
+    20.0,
+    42.4,
+    144
+   ],
+   "NPV (denominator: not anemic)": [
+    95.0,
+    93.9,
+    96.0,
+    3707
+   ]
+  },
+  {
+   "definition": "WHO ferritin cutoffs",
+   "age": "12-23 months",
+   "IDNA prevalence (denominator: all children)": [
+    7.9,
+    5.5,
+    11.2,
+    753
+   ],
+   "ID prevalence": [
+    8.7,
+    6.2,
+    12.1,
+    753
+   ],
+   "ID without anemia, % of ID (1 - sensitivity)": [
+    90.7,
+    79.7,
+    96.0,
+    75
+   ],
+   "Sensitivity of anemia for ID (denominator: ID)": [
+    9.3,
+    4.0,
+    20.3,
+    75
+   ],
+   "Specificity (denominator: no ID)": [
+    99.1,
+    97.0,
+    99.7,
+    678
+   ],
+   "PPV (denominator: anemic)": [
+    49.3,
+    18.1,
+    81.1,
+    15
+   ],
+   "NPV (denominator: not anemic)": [
+    92.0,
+    88.6,
+    94.4,
+    738
+   ]
+  },
+  {
+   "definition": "WHO ferritin cutoffs",
+   "age": "24-35 months",
+   "IDNA prevalence (denominator: all children)": [
+    7.7,
+    5.0,
+    11.9,
+    835
+   ],
+   "ID prevalence": [
+    9.8,
+    6.7,
+    14.1,
+    835
+   ],
+   "ID without anemia, % of ID (1 - sensitivity)": [
+    79.1,
+    66.4,
+    87.9,
+    76
+   ],
+   "Sensitivity of anemia for ID (denominator: ID)": [
+    20.9,
+    12.1,
+    33.6,
+    76
+   ],
+   "Specificity (denominator: no ID)": [
+    97.0,
+    95.3,
+    98.1,
+    759
+   ],
+   "PPV (denominator: anemic)": [
+    43.0,
+    27.2,
+    60.5,
+    47
+   ],
+   "NPV (denominator: not anemic)": [
+    91.9,
+    87.5,
+    94.8,
+    788
+   ]
+  },
+  {
+   "definition": "WHO ferritin cutoffs",
+   "age": "36-71 months",
+   "IDNA prevalence (denominator: all children)": [
+    3.3,
+    2.4,
+    4.4,
+    2263
+   ],
+   "ID prevalence": [
+    4.1,
+    3.1,
+    5.4,
+    2263
+   ],
+   "ID without anemia, % of ID (1 - sensitivity)": [
+    80.1,
+    65.2,
+    89.6,
+    84
+   ],
+   "Sensitivity of anemia for ID (denominator: ID)": [
+    19.9,
+    10.4,
+    34.8,
+    84
+   ],
+   "Specificity (denominator: no ID)": [
+    97.2,
+    96.2,
+    97.9,
+    2179
+   ],
+   "PPV (denominator: anemic)": [
+    23.1,
+    11.7,
+    40.5,
+    82
+   ],
+   "NPV (denominator: not anemic)": [
+    96.6,
+    95.4,
+    97.5,
+    2181
+   ]
+  },
+  {
+   "definition": "Ferritin <=20 ug/L (AAP)",
+   "age": "All 12-71 months",
+   "IDNA prevalence (denominator: all children)": [
+    18.6,
+    17.0,
+    20.3,
+    3851
+   ],
+   "ID prevalence": [
+    20.0,
+    18.4,
+    21.7,
+    3851
+   ],
+   "ID without anemia, % of ID (1 - sensitivity)": [
+    92.9,
+    89.8,
+    95.0,
+    789
+   ],
+   "Sensitivity of anemia for ID (denominator: ID)": [
+    7.1,
+    5.0,
+    10.2,
+    789
+   ],
+   "Specificity (denominator: no ID)": [
+    97.5,
+    96.7,
+    98.1,
+    3062
+   ],
+   "PPV (denominator: anemic)": [
+    41.5,
+    31.2,
+    52.5,
+    144
+   ],
+   "NPV (denominator: not anemic)": [
+    80.7,
+    79.0,
+    82.4,
+    3707
+   ]
+  },
+  {
+   "definition": "Ferritin <=20 ug/L (AAP)",
+   "age": "12-23 months",
+   "IDNA prevalence (denominator: all children)": [
+    29.6,
+    25.1,
+    34.5,
+    753
+   ],
+   "ID prevalence": [
+    30.4,
+    25.9,
+    35.3,
+    753
+   ],
+   "ID without anemia, % of ID (1 - sensitivity)": [
+    97.3,
+    94.0,
+    98.8,
+    229
+   ],
+   "Sensitivity of anemia for ID (denominator: ID)": [
+    2.7,
+    1.2,
+    6.0,
+    229
+   ],
+   "Specificity (denominator: no ID)": [
+    98.8,
+    96.1,
+    99.6,
+    524
+   ],
+   "PPV (denominator: anemic)": [
+    49.3,
+    18.1,
+    81.1,
+    15
+   ],
+   "NPV (denominator: not anemic)": [
+    69.9,
+    65.0,
+    74.5,
+    738
+   ]
+  },
+  {
+   "definition": "Ferritin <=20 ug/L (AAP)",
+   "age": "24-35 months",
+   "IDNA prevalence (denominator: all children)": [
+    26.8,
+    22.5,
+    31.7,
+    835
+   ],
+   "ID prevalence": [
+    29.9,
+    25.5,
+    34.8,
+    835
+   ],
+   "ID without anemia, % of ID (1 - sensitivity)": [
+    89.6,
+    84.7,
+    93.1,
+    236
+   ],
+   "Sensitivity of anemia for ID (denominator: ID)": [
+    10.4,
+    6.9,
+    15.3,
+    236
+   ],
+   "Specificity (denominator: no ID)": [
+    97.7,
+    95.8,
+    98.7,
+    599
+   ],
+   "PPV (denominator: anemic)": [
+    65.5,
+    48.7,
+    79.2,
+    47
+   ],
+   "NPV (denominator: not anemic)": [
+    71.8,
+    66.7,
+    76.4,
+    788
+   ]
+  },
+  {
+   "definition": "Ferritin <=20 ug/L (AAP)",
+   "age": "36-71 months",
+   "IDNA prevalence (denominator: all children)": [
+    13.8,
+    12.1,
+    15.7,
+    2263
+   ],
+   "ID prevalence": [
+    14.9,
+    13.2,
+    16.9,
+    2263
+   ],
+   "ID without anemia, % of ID (1 - sensitivity)": [
+    92.5,
+    87.2,
+    95.7,
+    324
+   ],
+   "Sensitivity of anemia for ID (denominator: ID)": [
+    7.5,
+    4.3,
+    12.8,
+    324
+   ],
+   "Specificity (denominator: no ID)": [
+    97.2,
+    96.2,
+    97.9,
+    1939
+   ],
+   "PPV (denominator: anemic)": [
+    31.9,
+    19.3,
+    47.8,
+    82
+   ],
+   "NPV (denominator: not anemic)": [
+    85.7,
+    83.7,
+    87.5,
+    2181
+   ]
+  },
+  {
+   "definition": "Total body iron <0 mg/kg",
+   "age": "All 12-71 months",
+   "IDNA prevalence (denominator: all children)": [
+    4.0,
+    3.2,
+    4.9,
+    3786
+   ],
+   "ID prevalence": [
+    4.9,
+    4.1,
+    5.9,
+    3786
+   ],
+   "ID without anemia, % of ID (1 - sensitivity)": [
+    80.4,
+    71.1,
+    87.2,
+    216
+   ],
+   "Sensitivity of anemia for ID (denominator: ID)": [
+    19.6,
+    12.8,
+    28.9,
+    216
+   ],
+   "Specificity (denominator: no ID)": [
+    97.5,
+    96.7,
+    98.1,
+    3570
+   ],
+   "PPV (denominator: anemic)": [
+    28.8,
+    19.5,
+    40.4,
+    140
+   ],
+   "NPV (denominator: not anemic)": [
+    95.9,
+    95.0,
+    96.7,
+    3646
+   ]
+  },
+  {
+   "definition": "Total body iron <0 mg/kg",
+   "age": "12-23 months",
+   "IDNA prevalence (denominator: all children)": [
+    7.3,
+    5.7,
+    9.3,
+    733
+   ],
+   "ID prevalence": [
+    8.1,
+    6.4,
+    10.3,
+    733
+   ],
+   "ID without anemia, % of ID (1 - sensitivity)": [
+    89.8,
+    78.9,
+    95.4,
+    79
+   ],
+   "Sensitivity of anemia for ID (denominator: ID)": [
+    10.2,
+    4.6,
+    21.1,
+    79
+   ],
+   "Specificity (denominator: no ID)": [
+    99.1,
+    97.0,
+    99.7,
+    654
+   ],
+   "PPV (denominator: anemic)": [
+    49.3,
+    18.1,
+    81.1,
+    15
+   ],
+   "NPV (denominator: not anemic)": [
+    92.6,
+    90.5,
+    94.2,
+    718
+   ]
+  },
+  {
+   "definition": "Total body iron <0 mg/kg",
+   "age": "24-35 months",
+   "IDNA prevalence (denominator: all children)": [
+    8.1,
+    5.7,
+    11.4,
+    821
+   ],
+   "ID prevalence": [
+    10.2,
+    7.6,
+    13.6,
+    821
+   ],
+   "ID without anemia, % of ID (1 - sensitivity)": [
+    79.6,
+    67.7,
+    87.9,
+    79
+   ],
+   "Sensitivity of anemia for ID (denominator: ID)": [
+    20.4,
+    12.1,
+    32.3,
+    79
+   ],
+   "Specificity (denominator: no ID)": [
+    97.1,
+    95.4,
+    98.2,
+    742
+   ],
+   "PPV (denominator: anemic)": [
+    44.5,
+    28.2,
+    62.1,
+    45
+   ],
+   "NPV (denominator: not anemic)": [
+    91.5,
+    88.1,
+    94.0,
+    776
+   ]
+  },
+  {
+   "definition": "Total body iron <0 mg/kg",
+   "age": "36-71 months",
+   "IDNA prevalence (denominator: all children)": [
+    2.1,
+    1.4,
+    3.1,
+    2232
+   ],
+   "ID prevalence": [
+    2.8,
+    2.0,
+    3.9,
+    2232
+   ],
+   "ID without anemia, % of ID (1 - sensitivity)": [
+    74.6,
+    55.5,
+    87.4,
+    58
+   ],
+   "Sensitivity of anemia for ID (denominator: ID)": [
+    25.4,
+    12.6,
+    44.5,
+    58
+   ],
+   "Specificity (denominator: no ID)": [
+    97.2,
+    96.3,
+    97.9,
+    2174
+   ],
+   "PPV (denominator: anemic)": [
+    20.7,
+    10.5,
+    36.5,
+    80
+   ],
+   "NPV (denominator: not anemic)": [
+    97.9,
+    96.8,
+    98.6,
+    2152
+   ]
+  }
+ ]
+}

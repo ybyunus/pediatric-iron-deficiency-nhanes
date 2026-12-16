@@ -1,0 +1,16 @@
+{
+  "n": 3608,
+  "missing_pct": {
+    "pir": 8.1,
+    "food_insecure": 2.1,
+    "wic": 2.3,
+    "insured": 0.1
+  },
+  "imputations": 20,
+  "iterations": 20,
+  "methods": "pir: predictive mean matching; food_insecure, wic, insured: logistic regression",
+  "OR": "0.75 (0.53-1.06)",
+  "fmi": 0.1,
+  "df": 73.6,
+  "design_df": 87
+}
