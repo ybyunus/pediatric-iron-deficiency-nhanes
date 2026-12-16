@@ -2,7 +2,11 @@
 
 > **Status:** manuscript prepared for journal submission; not yet published.
 
-**Manuscript:** version 7 (analysis revision 9).
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25308491.svg)](https://doi.org/10.5281/zenodo.25308491)
+
+**Manuscript:** version 7.5 (analysis revision 9, amendments 1–5).
+
+**Archive:** Zenodo, https://doi.org/10.5281/zenodo.25308491 (release v7.5).
 
 **Authors:** Yunus Bahadir (sole first author and corresponding author, mryunusbahadir@gmail.com); Muhammadjon Tursunbadalov, Mustafajon Tursunbadalov and Muharrem Kendirci (contributed equally as second authors). HopeResearch, HopeInHands, Houston, Texas.
 
