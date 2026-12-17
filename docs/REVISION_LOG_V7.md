@@ -83,3 +83,7 @@ Counts: main text 4,994 words; abstract 248.
 - Software versions confirmed against the environment: Python 3.13.18; numpy 2.5.3; pandas 3.0.5; scipy 1.18.1; scikit-learn 1.9.1; statsmodels 0.15.0; patsy 1.0.3; matplotlib 3.11.2; R 4.3.3 with survey 4.2.1, mice 3.16.0, haven 2.5.4 and jsonlite 1.8.8 (now pinned).
 - NHANES variables, weights and CRP units checked against build.py and the NCHS documentation: WTMEC2YR/WTMECPRP/WTPH2YR; LBXCRP mg/dL ×10; LBXHSCRP mg/L; RIDAGEEX/RIDEXAGM/RIDAGEMN; FSDHH. No discrepancies.
 - Not done here and needing people: authorship contributions confirmed by all four authors; Zenodo DOI; external biostatistician review; journal-specific formatting (deferred by the corresponding author).
+
+## Version 7.6 (16 December 2026): breastfeeding coding correction
+- While building Paper 2, the NCHS codebooks showed that DBD030 = 0 means "still breastfeeding", and 666666 (2015 onward) means stopping after 1,095 days. `code/breastfeeding.py` had treated 0 as zero days and 666666 as still breastfeeding. Fixed.
+- Effect: one cell in manuscript Table 6 changed. Food insecurity OR with breastfeeding adjustment: 0.69 (0.50–0.97) → 0.69 (0.49–0.97). The prevalence difference changed by 0.01 point. No other output changed. 78/78 checks pass.
