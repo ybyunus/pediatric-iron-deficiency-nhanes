@@ -290,9 +290,9 @@
    "factor": "Breastfeeding duration",
    "n": 3284,
    "OR_without": "0.69 (0.50-0.97)",
-   "OR_with": "0.69 (0.50-0.97)",
+   "OR_with": "0.69 (0.49-0.97)",
    "PD_without": -1.79,
-   "PD_with": -1.78
+   "PD_with": -1.79
   },
   {
    "factor": "SNAP receipt (income-screened)",
