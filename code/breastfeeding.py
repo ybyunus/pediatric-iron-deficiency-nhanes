@@ -7,10 +7,13 @@ for cyc, s in CYC.items():
     parts.append(d[["SEQN", "DBQ010", "DBD030"]])
 B = pd.concat(parts)
 A = pd.read_csv("data/nhanes_analytic.csv").merge(B, on="SEQN", how="left")
-# DBQ010 ever breastfed (1 yes 2 no); DBD030 age stopped breastfeeding in days (0 = still breastfeeding? 000000 code), 666666 = not yet stopped, 777777/999999 refused/DK
+# DBQ010 ever breastfed (1 yes, 2 no). DBD030 = age completely stopped breastfeeding (days). Per the NCHS codebooks:
+# 0 = still breastfeeding; 666666 = stopped after 1,095 days (3 years; 2015-16 onward); 777777/999999 = refused/don't know.
+# Corrected 16 Dec 2026: earlier versions treated 0 as zero days and 666666 as still breastfeeding.
 bf_days = A.DBD030.where(~A.DBD030.isin([777777, 999999]))
-still = A.DBD030 == 666666
-A["bf_months"] = np.where(A.DBQ010 == 2, 0, np.where(still, A.age_m, bf_days / 30.4))
+still = (A.DBQ010 == 1) & (A.DBD030.abs() < 1e-6)
+over3y = A.DBD030 == 666666
+A["bf_months"] = np.where(A.DBQ010 == 2, 0, np.where(still, A.age_m, np.where(over3y, np.minimum(A.age_m, 1096 / 30.4), bf_days / 30.4)))
 A.loc[A.DBQ010.isna() | A.DBQ010.isin([7, 9]), "bf_months"] = np.nan
 A["bf_ge12"] = np.where(A.bf_months.isna(), np.nan, (A.bf_months >= 12).astype(float))
 A["bf_cat"] = pd.cut(A.bf_months, [-0.1, 0.01, 6, 12, 100], labels=["never", "<6m", "6-11m", ">=12m"]).astype(str)
