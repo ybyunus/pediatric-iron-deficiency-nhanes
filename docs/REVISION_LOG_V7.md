@@ -111,3 +111,4 @@ Counts: main text 4,994 words; abstract 248.
 - Supplement: reproducibility paragraph now separates the v7.5 clean-room run from the later breastfeeding correction; two wrong table references fixed (S4 to S28, S12 to S6); joint-scenario note now cites Table S30; journal name removed.
 - Figure 1: right-hand boxes were clipped; redrawn.
 - No estimates changed.
+- Conflicts of interest: all four authors' officer roles at HopeInHands are now disclosed (previously "None").
