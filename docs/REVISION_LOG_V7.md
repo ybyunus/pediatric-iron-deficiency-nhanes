@@ -93,3 +93,11 @@ Counts: main text 4,994 words; abstract 248.
 - The v7.6 breastfeeding correction (Table 6, breastfeeding-adjusted OR 0.69, 95% CI 0.49–0.97) is now also applied to manuscript_blinded.docx. In v7.6 it had been applied only to the PDF.
 - Title page data availability statement updated to cite the Zenodo DOI and GitHub repository, matching the full manuscript.
 - No analysis, numbers or other text changed.
+
+## Version 7.8 (28 Dec 2026): consistency fixes after external review
+- README: "five questions" corrected to six (the list has six items); clean-room section updated to the final v7.5 run (78 checks, 34 outputs); "65 automated checks" in the AI statement corrected to 78. The manuscript and supplement already used 78 consistently.
+- Methods: the 2-point practical threshold is now explained in words (about 116 cases per 100,000 children at 25% capacity, one-eighth of the observed advantage; a judgment call), as in the analysis plan.
+- Discussion: the WIC and fortified-food explanation is now linked to the observed diet result (food-insecure children reported slightly more iron, including from fortified cereals).
+- To stay within 5,000 words, three redundant phrases were removed: the post-pandemic sentence in the comparison section (now folded into the limitations), "values outside them are not necessarily implausible", and "Supplement use was self-reported".
+- README results table: the stale 1.7-point joint-scenario figure replaced with the manuscript's 75-scenario results; matching update in QUESTIONS_FOR_INDEPENDENT_REVIEW.md.
+- No numbers or analyses changed.

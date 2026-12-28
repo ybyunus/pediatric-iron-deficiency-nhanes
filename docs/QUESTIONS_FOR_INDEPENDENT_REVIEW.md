@@ -14,7 +14,7 @@ These items need judgment from an independent statistician or epidemiologist. Th
 7. **Benchmark.** Is the largest measured covariate effect (|log OR| 0.83) a sensible benchmark? Is there external evidence on who declines pediatric phlebotomy that could inform δ?
 8. **CRP assumption.** Is it reasonable to assume nonrespondents come from the CRP ≤ 5 mg/L population?
 9. **Scale of δ.** Would a shift on the log-ferritin scale be more interpretable than a log-odds shift?
-10. **Threshold.** Is the prespecified 2-point threshold for a "practically negligible" age advantage defensible? The 1.7-point joint scenario falls below it.
+10. **Threshold.** Is the prespecified 2-point threshold for a "practically negligible" age advantage defensible? It equals about 116 cases per 100,000 children at 25% capacity (one-eighth of the observed advantage); 3 of 75 joint scenarios fall below it, one reversing to −0.9 points.
 
 ## Interpretation
 11. **Screening wording.** Does the wording on food-insecurity targeting (no demonstrated improvement; point estimates below random; bands include 0) avoid implying equivalence?
