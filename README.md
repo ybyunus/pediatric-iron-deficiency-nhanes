@@ -128,7 +128,7 @@ The numbers are computationally reproduced, but several statistical and interpre
 
 The authors used Claude (Anthropic) to assist with research planning, literature exploration, computational implementation, and manuscript preparation. The authors directed the research process and take full responsibility for the methodology, interpretation, accuracy, and scientific integrity of the work.
 
-Models used: Claude Opus 5.5 and Claude Sonnet 5.5, accessed through the claude.ai application in 2026. AI tools are not authors. The AI-assisted code was cross-checked computationally (Python versus R `survey`, an independent R reconstruction from the raw files, and 78 automated checks). The statistical methods are documented for review in `docs/TECHNICAL_REVIEW_FOR_BIOSTATISTICIAN.md`.
+Models used: Claude Opus 5.5, Claude Opus 5.6 and Claude Sonnet 5.5, accessed through the claude.ai application in 2026. AI tools are not authors. The AI-assisted code was cross-checked computationally (Python versus R `survey`, an independent R reconstruction from the raw files, and 78 automated checks). The statistical methods are documented for review in `docs/TECHNICAL_REVIEW_FOR_BIOSTATISTICIAN.md`.
 
 ## Data and ethics
 

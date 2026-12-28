@@ -40,7 +40,7 @@ ax.set_title("Household food insecurity and iron deficiency in U.S. children age
 fig.tight_layout(); fig.savefig("results/fig2_forest.png", facecolor="white", bbox_inches="tight", pad_inches=0.15)
 
 # Figure 1: sample flow
-fig, ax = plt.subplots(figsize=(7.2, 4.6), dpi=220); ax.set_axis_off(); ax.set_xlim(0, 10); ax.set_ylim(0, 10)
+fig, ax = plt.subplots(figsize=(7.2, 4.6), dpi=220); ax.set_axis_off(); ax.set_xlim(0, 10.3); ax.set_ylim(0, 10)
 boxes = [(8.8, "Examined children aged 1–5 years\nNHANES 2005–2010 and 2015–2023 (6 cycles)\nn = 7,150"),
          (6.2, "Ferritin and hemoglobin measured\nn = 4,074"),
          (3.6, "Analytic sample (prevalence estimates)\nn = 3,851"),
