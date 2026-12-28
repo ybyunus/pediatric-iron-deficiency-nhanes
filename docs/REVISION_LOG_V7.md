@@ -87,3 +87,9 @@ Counts: main text 4,994 words; abstract 248.
 ## Version 7.6 (16 December 2026): breastfeeding coding correction
 - While building Paper 2, the NCHS codebooks showed that DBD030 = 0 means "still breastfeeding", and 666666 (2015 onward) means stopping after 1,095 days. `code/breastfeeding.py` had treated 0 as zero days and 666666 as still breastfeeding. Fixed.
 - Effect: one cell in manuscript Table 6 changed. Food insecurity OR with breastfeeding adjustment: 0.69 (0.50–0.97) → 0.69 (0.49–0.97). The prevalence difference changed by 0.01 point. No other output changed. 78/78 checks pass.
+
+## Version 7.7 (28 Dec 2026): authorship and blinded-manuscript fix
+- Authorship changed at the corresponding author's request: all four authors contributed equally and share first authorship. Yunus Bahadir is listed first and remains the corresponding and presenting author. This applies to the title page, the full manuscript, the supplement header, README, CITATION.cff, .zenodo.json and the conference-abstract notes.
+- The v7.6 breastfeeding correction (Table 6, breastfeeding-adjusted OR 0.69, 95% CI 0.49–0.97) is now also applied to manuscript_blinded.docx. In v7.6 it had been applied only to the PDF.
+- Title page data availability statement updated to cite the Zenodo DOI and GitHub repository, matching the full manuscript.
+- No analysis, numbers or other text changed.
