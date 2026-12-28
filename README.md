@@ -12,7 +12,7 @@
 
 ## Overview
 
-Central question: how well do commonly available demographic and socioeconomic indicators identify iron deficiency in young US children when testing capacity is limited? The study uses the US National Health and Nutrition Examination Survey (NHANES) to answer five questions:
+Central question: how well do commonly available demographic and socioeconomic indicators identify iron deficiency in young US children when testing capacity is limited? The study uses the US National Health and Nutrition Examination Survey (NHANES) to answer six questions:
 
 1. **Association:** Is household food insecurity associated with iron deficiency? This uses 2005–2020, the periods with both ferritin and the household food security scale.
 2. **Targeting across capacities:** How many iron-deficient children are found when a given share of children (1–100%) is tested in the order set by food insecurity, poverty or age? Three definitions are used: WHO ferritin, AAP ferritin ≤20 µg/L and total body iron.
@@ -35,7 +35,7 @@ Prevalence estimates use all six NHANES periods with pediatric ferritin: 2005–
 | Age vs food insecurity across 5–95% capacity | Simultaneous 95% band excludes 0 throughout; peak +20.3 points at 35% |
 | Food insecurity vs random selection across 5–95% capacity | Point estimates below random at every capacity; simultaneous 95% band includes 0 throughout |
 | δ for food-insecure nonrespondents at which the OR reaches 1 / food insecurity beats random / the age advantage falls to 2 points | 0.77 (OR 2.2) / 0.67 (OR 1.95) / 1.72 (OR 5.6) |
-| Smallest age advantage with each δ within the ±0.83 benchmark range (joint age and food security scenario) | 1.7 points (below the prespecified 2-point threshold) |
+| Joint age-by-food-security nonresponse scenarios (75, each δ within ±0.83): age advantage ≤2 points / smallest value / lower limit ≤0 | 3 of 75 / −0.9 (−7.4 to 6.2) / 10 of 75 |
 | Empirical δ for 602 partial respondents (blood count, no ferritin): all / food insecure | −0.10 (−0.29 to 0.10) / −0.19 (−0.54 to 0.14) |
 | Validation, NHANES 1999–2004 (n = 2,120): age − FI at 25% / FI − random / FI OR | +11.7 (1.4 to 23.5) / +2.8 (−6.9 to 12.1) / 1.20 (0.50–2.24) |
 | 2005–2010 iron-deficient cases reclassified by harmonization | 60 of 202 (30%) |
@@ -115,7 +115,7 @@ All stochastic steps use fixed seeds, so results reproduce exactly:
 
 These checks were actually executed; see `docs/execution_log.md` and `docs/REPRODUCIBILITY_AND_TECHNICAL_VERIFICATION.md`.
 
-- **Clean-room run (final, version 7.2).** On 14 December 2026, after the final edits, `bash run_all.sh` was run in an empty folder containing only `code/`, `tests/` and `run_all.sh`, without `SKIP_QR`. It downloaded all 87 NHANES files from CDC (72 primary and 15 for the 1999–2004 validation; all byte-identical to those used), regenerated the 1,000-replicate quantile bootstrap and every analysis, and exited with status 0 in 21 min 40 s. All 65 checks passed, and all 31 output files were byte-identical to the reported results (`docs/REPRODUCIBILITY_REPORT.md`, `docs/execution_log_v7_2.txt`).
+- **Clean-room run (final, version 7.5).** On 15 December 2026, after the final edits, `bash run_all.sh` was run in an empty folder from a fresh download of all 87 NHANES files (72 primary and 15 for the 1999–2004 replication), without `SKIP_QR`. It regenerated the 1,000-replicate quantile bootstrap and every analysis and exited without error in 19 minutes. All 78 checks passed, and all 34 output files were byte-identical to the reported results. (An earlier version 7.2 clean-room run with 65 checks and 31 outputs is logged in `docs/execution_log_v7_2.txt`.) The version 7.6 breastfeeding correction changed one output (`tables/revision3.json`) and was re-checked with all 78 checks.
 - **Python vs R.** Model C matched in R survey 4.2.1: coefficients agree to about 1e-9 and standard errors to about 1e-6.
 - **Independent R reconstruction.** Starting from the raw files, it reproduced every sample size (7,150 / 4,074 / 3,851 / 3,302), the case counts, prevalence 5.83% (4.69–6.97) and OR 0.699 (0.500–0.976).
 - **Ferritin harmonization.** Recomputing from the raw values reproduced the stored values to within 3 × 10⁻¹⁴.
@@ -128,7 +128,7 @@ The numbers are computationally reproduced, but several statistical and interpre
 
 The authors used Claude (Anthropic) to assist with research planning, literature exploration, computational implementation, and manuscript preparation. The authors directed the research process and take full responsibility for the methodology, interpretation, accuracy, and scientific integrity of the work.
 
-Models used: Claude Opus 5.5 and Claude Sonnet 5.5, accessed through the claude.ai application in 2026. AI tools are not authors. The AI-assisted code was cross-checked computationally (Python versus R `survey`, an independent R reconstruction from the raw files, and 65 automated checks). The statistical methods are documented for review in `docs/TECHNICAL_REVIEW_FOR_BIOSTATISTICIAN.md`.
+Models used: Claude Opus 5.5 and Claude Sonnet 5.5, accessed through the claude.ai application in 2026. AI tools are not authors. The AI-assisted code was cross-checked computationally (Python versus R `survey`, an independent R reconstruction from the raw files, and 78 automated checks). The statistical methods are documented for review in `docs/TECHNICAL_REVIEW_FOR_BIOSTATISTICIAN.md`.
 
 ## Data and ethics
 
