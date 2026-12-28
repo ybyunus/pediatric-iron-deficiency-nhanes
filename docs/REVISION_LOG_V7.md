@@ -101,3 +101,13 @@ Counts: main text 4,994 words; abstract 248.
 - To stay within 5,000 words, three redundant phrases were removed: the post-pandemic sentence in the comparison section (now folded into the limitations), "values outside them are not necessarily implausible", and "Supplement use was self-reported".
 - README results table: the stale 1.7-point joint-scenario figure replaced with the manuscript's 75-scenario results; matching update in QUESTIONS_FOR_INDEPENDENT_REVIEW.md.
 - No numbers or analyses changed.
+
+## Version 7.9 (28 Dec 2026): pre-submission integrity check
+- Discussion: "fortified cereals" (added in v7.8) corrected to "ready-to-eat and infant cereals"; the food codes do not identify fortification.
+- 2-point threshold: about 117, not 116, cases per 100,000 (0.02 x 5,829).
+- Methods and supplement now state that the analysis plan was not publicly registered.
+- AI disclosure: Claude Opus 5.6 added to the models used.
+- Limitation "Supplement use was self-reported" restored (removed in v7.8).
+- Supplement: reproducibility paragraph now separates the v7.5 clean-room run from the later breastfeeding correction; two wrong table references fixed (S4 to S28, S12 to S6); joint-scenario note now cites Table S30; journal name removed.
+- Figure 1: right-hand boxes were clipped; redrawn.
+- No estimates changed.
