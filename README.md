@@ -4,9 +4,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25308491.svg)](https://doi.org/10.5281/zenodo.25308491)
 
-**Manuscript:** version 7.5 (analysis revision 9, amendments 1–5).
+**Manuscript:** version 7.8 (analysis revision 9, amendments 1–5; v7.6 breastfeeding coding correction; v7.7 equal co-first authorship; v7.8 consistency fixes). Changes are listed in `docs/REVISION_LOG_V7.md`.
 
-**Archive:** Zenodo, https://doi.org/10.5281/zenodo.25308491 (release v7.5).
+**Archive:** Zenodo, https://doi.org/10.5281/zenodo.25308491 (first archived with release v7.5; later releases, including v7.8, are archived as new versions of the same Zenodo record).
 
 **Authors:** Yunus Bahadir (corresponding author, mryunusbahadir@gmail.com), Muhammadjon Tursunbadalov, Mustafajon Tursunbadalov and Muharrem Kendirci. All four authors contributed equally and share first authorship. HopeResearch, HopeInHands, Houston, Texas.
 
