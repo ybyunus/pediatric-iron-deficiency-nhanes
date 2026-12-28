@@ -5,14 +5,14 @@ These are three versions of **one** study, written for different audiences. They
 ---
 
 ## Author block for every abstract submission (enter in exactly this order)
-1. **Yunus Bahadir**: sole first author, presenting author and corresponding author. Michael E. DeBakey High School for Health Professions; HopeResearch, HopeInHands, Houston, TX. mryunusbahadir@gmail.com
-2. **Muhammadjon Tursunbadalov**: second author (equal contribution). SST Champions College Prep, School of Science and Technology; HopeResearch, HopeInHands, Houston, TX. Email: in the corresponding author's private notes
-3. **Mustafajon Tursunbadalov**: second author (equal contribution). SST Champions College Prep, School of Science and Technology; HopeResearch, HopeInHands, Houston, TX. Email: in the corresponding author's private notes
-4. **Muharrem Kendirci**: second author (equal contribution). Harmony School of Innovation – Katy; HopeResearch, HopeInHands, Katy, TX. Email: in the corresponding author's private notes
+1. **Yunus Bahadir**: co-first author (equal contribution), presenting author and corresponding author. Michael E. DeBakey High School for Health Professions; HopeResearch, HopeInHands, Houston, TX. mryunusbahadir@gmail.com
+2. **Muhammadjon Tursunbadalov**: co-first author (equal contribution). SST Champions College Prep, School of Science and Technology; HopeResearch, HopeInHands, Houston, TX. Email: in the corresponding author's private notes
+3. **Mustafajon Tursunbadalov**: co-first author (equal contribution). SST Champions College Prep, School of Science and Technology; HopeResearch, HopeInHands, Houston, TX. Email: in the corresponding author's private notes
+4. **Muharrem Kendirci**: co-first author (equal contribution). Harmony School of Innovation – Katy; HopeResearch, HopeInHands, Katy, TX. Email: in the corresponding author's private notes
 
 Portal rules:
-- Do **not** tick "equal first author".
-- Where a contribution note is allowed, enter: "Yunus Bahadir is the sole first author. Muhammadjon Tursunbadalov, Mustafajon Tursunbadalov and Muharrem Kendirci contributed equally as second authors."
+- Tick "equal first author" (or equivalent) for all four authors; keep Yunus Bahadir listed first.
+- Where a contribution note is allowed, enter: "All four authors contributed equally and share first authorship."
 
 
 ## A. Public health version (for example APHA Annual Meeting)

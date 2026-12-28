@@ -8,7 +8,7 @@
 
 **Archive:** Zenodo, https://doi.org/10.5281/zenodo.25308491 (release v7.5).
 
-**Authors:** Yunus Bahadir (sole first author and corresponding author, mryunusbahadir@gmail.com); Muhammadjon Tursunbadalov, Mustafajon Tursunbadalov and Muharrem Kendirci (contributed equally as second authors). HopeResearch, HopeInHands, Houston, Texas.
+**Authors:** Yunus Bahadir (corresponding author, mryunusbahadir@gmail.com), Muhammadjon Tursunbadalov, Mustafajon Tursunbadalov and Muharrem Kendirci. All four authors contributed equally and share first authorship. HopeResearch, HopeInHands, Houston, Texas.
 
 ## Overview
 
