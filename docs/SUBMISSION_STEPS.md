@@ -32,4 +32,3 @@ These steps need your own accounts, so they cannot be done from here.
   - Figures 1–5 as separate files.
   - Blinded supplement (PDF or docx).
   - STROBE-nut checklist (Table S19 of the supplement).
-- Keep Dr Kyriakides's written permission on file.
