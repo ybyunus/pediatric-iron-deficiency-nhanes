@@ -113,3 +113,4 @@ Counts: main text 4,994 words; abstract 248.
 - No estimates changed.
 - Conflicts of interest: all four authors' officer roles at HopeInHands are now disclosed (previously "None").
 - Title page: the personal acknowledgment was removed at the corresponding author's instruction, and the generative AI statement was shortened (same tool, models and uses). The longer statement remains in the README and supplement.
+- Zenodo DOI corrected to the all-versions DOI (10.5281/zenodo.25308490). The DOI cited before (ending 491) opens one early version only.
