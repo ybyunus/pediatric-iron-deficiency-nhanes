@@ -129,7 +129,7 @@ Rerun: `bash run_all.sh` (about 25 minutes; `SKIP_QR=1` reuses the quantile boot
     - Software versions were verified against the execution environment (Python 3.13.18, numpy 2.5.3, pandas 3.0.5, scikit-learn 1.9.1, scipy 1.18.1, statsmodels 0.15.0; R 4.3.3, survey 4.2.1, mice 3.16.0, haven 2.5.4).
     - All tables and statistics are rendered from the final result files, and 40/40 tests pass.
     - Checksums are in FREEZE.md.
-    - **Cannot be confirmed by Claude:** author review and approval, Kyriakides's permission to be named, and the AI models and access dates for work done before this session (this session used Claude Opus 5.5 and Claude Sonnet 5.5 via claude.ai).
+    - **Cannot be confirmed by Claude:** author review and approval, the acknowledged consultant's permission to be named, and the AI models and access dates for work done before this session (this session used Claude Opus 5.5 and Claude Sonnet 5.5 via claude.ai).
 
 ## Revision 8 (13 December 2026), then frozen
 
@@ -140,7 +140,7 @@ Rerun: `bash run_all.sh` (about 25 minutes; `SKIP_QR=1` reuses the quantile boot
    - **Versions:** checked against `pip freeze` and R `packageVersion()` in the execution environment on 13 Dec 2026. Python 3.13.18; numpy 2.5.3; pandas 3.0.5; scipy 1.18.1; scikit-learn 1.9.1; statsmodels 0.15.0; patsy 1.0.3; matplotlib 3.11.2; R 4.3.3; survey 4.2.1; mice 3.16.0; haven 2.5.4; jsonlite 1.8.8. All match the manuscript and requirements.txt. sessionInfo.txt was regenerated with every R package loaded.
    - **AI disclosure, verified:** this working session ran through claude.ai and used Claude Opus 5.5 and Claude Sonnet 5.5 (the model was switched between them during the session).
    - **AI disclosure, not verified:** which models were used in earlier sessions of the project; the authors must confirm.
-5. **Acknowledgment permission:** the title page now carries a visible "PERMISSION PENDING" note before Dr Kyriakides's name. Permission has **not** been obtained or confirmed. (Superseded 14 Dec 2026: the note was removed at the authors' instruction.)
+5. **Acknowledgment permission:** the title page now carries a visible "PERMISSION PENDING" note before the consultant's name. Permission has **not** been obtained or confirmed. (Superseded 14 Dec 2026: the note was removed at the authors' instruction.)
 
 ## Revision 9: scientific strengthening (14 Dec 2026)
 - [x] Analysis plan written before the new analyses (ANALYSIS_PLAN_REVISION9.md), with one documented amendment (seed alignment)

@@ -22,7 +22,7 @@ These items need judgment from an independent statistician or epidemiologist. Th
 13. **Scenarios.** Are the per-100,000 scenarios presented with enough caveats (hypothetical capacity, no further nonresponse, historical prevalence)?
 
 ## Process items for the authors
-14. Keep Dr Kyriakides's written permission on file.
+14. (Closed 28 Dec 2026: the personal acknowledgment was removed.)
 15. Check quotations from the AAP 2026 report against the publisher version. Our copy was a third-party-hosted full text.
 16. Optionally search Scopus, Web of Science, Embase and Google Scholar. Only PubMed and the web were searched.
 17. Confirm the AI models used in sessions before this one. Only Claude Opus 5.5 and Claude Sonnet 5.5 were verified.

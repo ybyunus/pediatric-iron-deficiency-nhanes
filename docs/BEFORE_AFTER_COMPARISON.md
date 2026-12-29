@@ -59,7 +59,7 @@ Previous version: `frozen_v1/` (results and documents as of revision 8). The pri
 | MNAR labels | modest / large / extreme | Benchmark sensitivity ranges (|δ| ≤ 0.41, ≤ 0.83) with explicit δ and OR; stated not to be plausibility estimates |
 | MNAR screening robustness | "robust except under extreme assumptions" | Direction preserved within benchmarks; size fell to 1.7 points (below the 2-point threshold) in a joint scenario; FI beats random at δ ≥ 0.67; not robust to every pattern |
 | Poverty maximum (TBI) | 7.0 points (5% grid) | 7.1 points (1% grid, consistent with the other curve maxima) |
-| Kyriakides acknowledgment | Note removed | Kept; corresponding author confirmed written permission on 14 Dec 2026 |
+| Consultant acknowledgment | Note removed | Permission confirmed 14 Dec 2026; acknowledgment removed 28 Dec 2026 at the corresponding author's instruction |
 | Results | — | No statistical estimate changed. Figure 5 axis labels changed only |
 | Automated checks | 55 | 57 |
 
