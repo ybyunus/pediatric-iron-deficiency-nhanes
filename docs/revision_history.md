@@ -174,4 +174,4 @@ Pre-submission fixes: rounding precision (51.8 vs 51.9), Table S24 footnote, sup
 Text polish only (CRP-restricted OR noted in the Discussion; validation framed as a historical check; public health abstract simplified; Q&A preparation). No code or results changed.
 
 ## Authorship (14 December 2026)
-Authorship changed at the corresponding author's instruction: Yunus Bahadir is the sole first author (also presenting and corresponding author). Muhammadjon Tursunbadalov, Mustafajon Tursunbadalov and Muharrem Kendirci contributed equally as second authors. Updated in the title page, the Authorship declaration, the supplement, the README, CITATION.cff, .zenodo.json and the conference abstract author block. No results changed.
+Authorship changed at the corresponding author's instruction: Yunus Bahadir is the sole first author (also presenting and corresponding author). [former co-author], Mustafajon Tursunbadalov and Muharrem Kendirci contributed equally as second authors. Updated in the title page, the Authorship declaration, the supplement, the README, CITATION.cff, .zenodo.json and the conference abstract author block. No results changed.
