@@ -1,7 +1,7 @@
 {
  "upload_type": "software",
- "title": "Household food insecurity, poverty and age as indicators for iron deficiency testing under limited capacity in US children aged 1–5 years: an assay-harmonized analysis of NHANES 2005–2023 (analysis code and outputs, version 7.10)",
- "version": "v7.10",
+ "title": "Household food insecurity, poverty and age as indicators for iron deficiency testing under limited capacity in US children aged 1–5 years: an assay-harmonized analysis of NHANES 2005–2023 (analysis code and outputs, version 7.11)",
+ "version": "v7.11",
  "publication_date": "2026-12-28",
  "description": "Analysis code, one-step reproduction script (downloads public NHANES files from CDC), automated checks, independent R reconstruction, outputs, figures and documentation for the manuscript of the same title. Public NHANES data only; no restricted data are included. Unpublished manuscript; not peer reviewed.",
  "creators": [

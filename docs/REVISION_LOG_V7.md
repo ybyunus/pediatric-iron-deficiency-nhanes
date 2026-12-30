@@ -118,3 +118,9 @@ Counts: main text 4,994 words; abstract 248.
 ## Version 7.10 (28 Dec 2026): author list
 - One co-author was removed from the author list at his own request, as reported by the corresponding author. The remaining three authors contributed equally and share first authorship. Title page, manuscript, supplement header, README, CITATION.cff and .zenodo.json updated.
 - No analysis, numbers or other text changed.
+
+## Version 7.11 (29 Dec 2026): citation update
+- Introduction: the description of Eicher-Miller 2009 corrected from "adolescents" to "ages 3–19 years", the age range that study analyzed.
+- Added Pfeiffer 2026 (Curr Dev Nutr 10, 107689), a CDC-led NHANES 1999–2023 biomarker analysis that found no significant change in iron biomarkers at ages 1–5 years. It is cited with the other reports of stable iron status. References 14–36 are renumbered 15–37.
+- One phrase shortened ("our search found") to keep the main text at 5,000 words.
+- No analysis, numbers or conclusions changed. The supplement is unchanged.

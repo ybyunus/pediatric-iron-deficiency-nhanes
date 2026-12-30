@@ -77,3 +77,8 @@ Every reference was checked with a web search and, where possible, by opening th
 | ferc | NCHS L06TFR_C: piecewise regression on 2003 vs 2004 percentiles confirmed | NCHS documentation page |
 | fertinf | Log10(E170) = 0.989·Log10(Hitachi 912) + 0.049 reconfirmed | NCHS FERTIN_F page |
 Removed duplicate citation sentence (eicher, jun) from the Introduction; both remain cited elsewhere. Total references: 36.
+
+## Version 7.11 (29 December 2026)
+- Pfeiffer CM, Sternberg MR, Powers CD, et al. (2026) Curr Dev Nutr 10, 107689, doi:10.1016/j.cdnut.2026.107689: checked against the PubMed Central page (PMC13185987).
+- Eicher-Miller 2009: age range (3–19 years) checked against the PubMed abstract (PMID 19776137).
+- References 14–36 in earlier versions are now 15–37.
