@@ -91,3 +91,6 @@ Guideline checks (web): AAP 2026 full text (third-party hosted copy; the publish
 
 ## Version 7.1: targeted web searches (14 December 2026)
 Four extended web searches (W1–W4) are listed with their findings in NOVELTY_REPORT.md. OpenAlex was not reachable from this environment. Scopus, Web of Science, Embase and Google Scholar remain unsearched; anyone with library access should run P1–P8 there.
+
+## Version 7.11: update web searches (29 December 2026)
+Ten general web searches covered food insecurity, poverty and age as indicators for iron deficiency testing in young US children, NHANES 2021–2023 iron status, risk-based ferritin screening, ferritin harmonization, and preprints. We found no study comparing household food insecurity, poverty and age as targeting rules at equal testing capacity. Closest new records: Pfeiffer 2026 (iron status trends; no food security, income or targeting analysis; now cited) and a Zenodo archive dated 14 December 2026 (record 25181719) on reclassification under the 2026 ferritin threshold, seen only as a search summary because the page could not be opened. PubMed was not searched again with P1–P8 on this date.
