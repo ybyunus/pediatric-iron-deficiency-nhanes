@@ -124,3 +124,8 @@ Counts: main text 4,994 words; abstract 248.
 - Added Pfeiffer 2026 (Curr Dev Nutr 10, 107689), a CDC-led NHANES 1999–2023 biomarker analysis that found no significant change in iron biomarkers at ages 1–5 years. It is cited with the other reports of stable iron status. References 14–36 are renumbered 15–37.
 - One phrase shortened ("our search found") to keep the main text at 5,000 words.
 - No analysis, numbers or conclusions changed. The supplement is unchanged.
+
+## Version 7.12 (30 Dec 2026): supplement footnote correction
+- Supplement, note under Table S31 (page S35): a raw Hitachi ferritin value of 10 harmonizes to 12.0009 µg/L, not 11.99 µg/L as printed. The Supplementary methods and Table S9 already gave the correct value.
+- Same note: the cross-reference for the simulation draws corrected from Table S13 to Table S9.
+- No analysis, numbers in any table, or conclusions changed. The manuscript is unchanged from version 7.11.
