@@ -6,7 +6,7 @@ These are three versions of **one** study, written for different audiences. They
 
 ## Author block for every abstract submission (enter in exactly this order)
 1. **Yunus Bahadir**: co-first author (equal contribution), presenting author and corresponding author. Michael E. DeBakey High School for Health Professions; HopeResearch, HopeInHands, Houston, TX. mryunusbahadir@gmail.com
-2. **Mustafajon Tursunbadalov**: co-first author (equal contribution). SST Champions College Prep, School of Science and Technology; HopeResearch, HopeInHands, Houston, TX. Email: in the corresponding author's private notes
+2. **Mustafojon Tursunbadalov**: co-first author (equal contribution). SST Champions College Prep, School of Science and Technology; HopeResearch, HopeInHands, Houston, TX. Email: in the corresponding author's private notes
 3. **Muharrem Kendirci**: co-first author (equal contribution). Harmony School of Innovation – Katy; HopeResearch, HopeInHands, Katy, TX. Email: in the corresponding author's private notes
 
 Portal rules:

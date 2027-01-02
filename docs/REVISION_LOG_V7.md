@@ -37,7 +37,7 @@ Changes were specified in analysis-plan amendments 2–3 before the correspondin
 | 2 | Table S24 footnote (AAP 2026 source caveat) | Footnote now cites the report (volume, article number, DOI). The official publisher PDF could not be retrieved here (bot verification; library access needed). **Authors: check the Table S24 AAP rows against the official PDF before submission** (a 5-minute check) |
 | 3 | Repository link / DOI | Added .zenodo.json metadata, an updated CITATION.cff (v7.1) and docs/SUBMISSION_STEPS.md. Also built an **anonymized package** (no names, affiliations, GitHub user or acknowledged colleague) for PHN's double-anonymous review. The DOI or private link must be created by the authors; the data-availability sentence is ready to receive it |
 | 4a | Word count | Confirmed: PHN's 5,000-word limit excludes the abstract, references, tables, figures and acknowledgements. Main text 4,990 (Introduction to Conclusions, including headings); abstract 249 |
-| 4b | Supplement author line | Full given names: Yunus Bahadir, [former co-author], Mustafajon Tursunbadalov, Muharrem Kendirci. A blinded supplement (no author line) is also produced for review |
+| 4b | Supplement author line | Full given names: Yunus Bahadir, [former co-author], Mustafojon Tursunbadalov, Muharrem Kendirci. A blinded supplement (no author line) is also produced for review |
 
 ## Version 7.3 (14 December 2026): polish and reviewer-probe preparation
 | # | Comment | Response |
@@ -50,7 +50,7 @@ Changes were specified in analysis-plan amendments 2–3 before the correspondin
 | — | Counts | Main text 4,995 words; abstract 249. No analysis or result changed; code unchanged since the version 7.2 clean run |
 
 ## Authorship (14 December 2026)
-Authorship changed at the corresponding author's instruction: Yunus Bahadir is the sole first author (also presenting and corresponding author). [former co-author], Mustafajon Tursunbadalov and Muharrem Kendirci contributed equally as second authors. Updated in the title page, the Authorship declaration, the supplement, the README, CITATION.cff, .zenodo.json and the conference abstract author block. No results changed.
+Authorship changed at the corresponding author's instruction: Yunus Bahadir is the sole first author (also presenting and corresponding author). [former co-author], Mustafojon Tursunbadalov and Muharrem Kendirci contributed equally as second authors. Updated in the title page, the Authorship declaration, the supplement, the README, CITATION.cff, .zenodo.json and the conference abstract author block. No results changed.
 
 ## Version 7.4 (14 December 2026): response to the independent limitations review (12 items)
 New analyses were written into the analysis plan (Amendment 4) before they were run. Code: `code/revision10.py`, `code/mnar_joint.py`; comparator block added to `code/validation_1999_2004.py` (earlier validation outputs are byte-identical apart from the added key). Ten new automated checks (75 in total).
@@ -129,3 +129,7 @@ Counts: main text 4,994 words; abstract 248.
 - Supplement, note under Table S31 (page S35): a raw Hitachi ferritin value of 10 harmonizes to 12.0009 µg/L, not 11.99 µg/L as printed. The Supplementary methods and Table S9 already gave the correct value.
 - Same note: the cross-reference for the simulation draws corrected from Table S13 to Table S9.
 - No analysis, numbers in any table, or conclusions changed. The manuscript is unchanged from version 7.11.
+
+## Version 7.13 (1 Jan 2027): author name spelling
+- Second author's given name corrected to "Mustafojon" (previously printed as "Mustafajon") in the manuscript, title page, supplement, README, CITATION.cff, .zenodo.json and docs.
+- No analysis, numbers or other text changed.
