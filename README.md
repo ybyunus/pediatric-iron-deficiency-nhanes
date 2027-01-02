@@ -4,11 +4,11 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25308490.svg)](https://doi.org/10.5281/zenodo.25308490)
 
-**Manuscript:** version 7.12 (analysis revision 9, amendments 1–5; v7.6 breastfeeding coding correction; v7.7 equal co-first authorship; v7.8 consistency fixes; v7.9 pre-submission corrections; v7.10 author list; v7.11 citation update; v7.12 supplement footnote correction). Changes are listed in `docs/REVISION_LOG_V7.md`.
+**Manuscript:** version 7.13 (analysis revision 9, amendments 1–5; v7.6 breastfeeding coding correction; v7.7 equal co-first authorship; v7.8 consistency fixes; v7.9 pre-submission corrections; v7.10 author list; v7.11 citation update; v7.12 supplement footnote correction; v7.13 author name spelling). Changes are listed in `docs/REVISION_LOG_V7.md`.
 
 **Archive:** Zenodo, https://doi.org/10.5281/zenodo.25308490 (this DOI covers all versions and opens the latest one; each release is archived as a new version).
 
-**Authors:** Yunus Bahadir (corresponding author, mryunusbahadir@gmail.com), Mustafajon Tursunbadalov and Muharrem Kendirci. All three authors contributed equally and share first authorship. HopeResearch, HopeInHands, Houston, Texas.
+**Authors:** Yunus Bahadir (corresponding author, mryunusbahadir@gmail.com), Mustafojon Tursunbadalov and Muharrem Kendirci. All three authors contributed equally and share first authorship. HopeResearch, HopeInHands, Houston, Texas.
 
 ## Overview
 
